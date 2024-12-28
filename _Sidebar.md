@@ -1,2 +1,1 @@
-# 🏠 Home
-🚚 개발 기간 (2024.12.21 ~ 2025.03.08)
+# 🏠 [Home](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki)
