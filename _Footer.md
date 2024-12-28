@@ -1,1 +1,1 @@
-Copyright © 2024 FC-InnerCircle 2th o2o project BackEnd team 🚚
+Copyright © 2024 FC-InnerCircle 2th o2o project backend team 🚚
