@@ -14,6 +14,7 @@
 ## 결재 (payment)
 - FinTech API 모듈 연동
 ## 배달 (delivery)
+- 라이더 검색
 ## 매장 (store)
 - 검색(둘다 가능해야함)
   - 위치 기반 검색
