@@ -3,11 +3,11 @@
 📦 o2o
  ┣ 📂app-admin
  ┃  ┣ 📂member
- ┃  ┣ 📂payment
  ┃  ┣ 📂order
  ┃  ┗ 📂review
  ┣ 📂app-service
  ┃  ┣ 📂member
+ ┃  ┣ 📂payment
  ┃  ┣ 📂order
  ┃  ┗ 📂review
  ┗ 📂module
