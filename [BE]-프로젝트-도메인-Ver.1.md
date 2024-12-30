@@ -1,77 +1,42 @@
 # 📖 도메인별 상세 설명
 ## 회원 (member)
-```
-controller: 계정 생성, 로그인/로그아웃, 프로필 관리 API 구현.
-service: 회원 관련 비즈니스 로직.
-repository: 회원 데이터 CRUD.
-entity: 회원 엔티티 정의.
-dto: 요청/응답 DTO 정의.
-exception: 회원 관련 커스텀 예외 처리.
-```
+- 계정 생성
+- 로그인/로그아웃
+- 프로필 관리
+  - 일반사용자(닉네임, 배달지..)
+  - 점주(닉네임,...)
 ## 주문 (order)
-```
-controller: 주문 생성, 조회, 취소 API 구현.
-service: 주문 관련 비즈니스 로직.
-repository: 주문 데이터 CRUD.
-entity: 주문 엔티티 정의.
-dto: 요청/응답 DTO 정의.
-exception: 주문 관련 커스텀 예외 처리.
-```
+- 주문 조회
+- 주문 생성
+- 주문 취소
+- 장바구니
+  - Front에서 관리하는 방식은 어떨까?
 ## 결재 (payment)
-```
-controller: 주문 생성, 조회, 취소 API 구현.
-service: 주문 관련 비즈니스 로직.
-repository: 주문 데이터 CRUD.
-entity: 주문 엔티티 정의.
-dto: 요청/응답 DTO 정의.
-exception: 주문 관련 커스텀 예외 처리.
-```
+- FinTech API 모듈 연동
 ## 배달 (delivery)
-```
-controller: 배달 관련 API 구현.
-service: 배달 관련 비즈니스 로직.
-repository: 배달 데이터 CRUD.
-entity: 배달 엔티티 정의.
-dto: 요청/응답 DTO 정의.
-exception: 배달 관련 커스텀 예외 처리.
-```
 ## 매장 (store)
+- 검색(둘다 가능해야함)
+  - 위치 기반 검색
+  - 키워드 기반 검색
+- 상품등록
+- 매장관리
+  - 배달 지역
+  - 매장 오픈/마감
+- 매장 Metadata
 ```
-controller: 매장 검색, 상품 등록, 매장 관리 API 구현.
-service: 매장 관련 비즈니스 로직.
-repository: 매장 데이터 CRUD.
-entity: 매장 엔티티 정의.
-dto: 요청/응답 DTO 정의.
-exception: 매장 관련 커스텀 예외 처리.
+소개, 휴무일, 공휴일, 휴게시간, 영업시간, 배달, 포장여부, 포장 할인 금액, 최소 주문 금액, 할증 금액, 주문금액별 배달팁, 공휴일 할증 배달팁, 사업자 번호, 사업자 계좌번호, 수수료, 쿠폰, 서비스 만료 일자
 ```
 ## 리뷰 (review)
-```
-controller: 리뷰 등록, 조회, 답글, 삭제, 수정 API 구현.
-service: 리뷰 관련 비즈니스 로직.
-repository: 리뷰 데이터 CRUD.
-entity: 리뷰 엔티티 정의.
-dto: 요청/응답 DTO 정의.
-exception: 리뷰 관련 커스텀 예외 처리.
-```
+- 리뷰 등록
+- 리뷰 조회
+- 리뷰 답글
+- 리뷰 삭제
+- 리뷰 수정
+- 리뷰 욕설 제한 및 필터링
+- 리뷰 봇 차단
+- 리뷰 리포트
 ## 알림 (notification)
-```
-controller: 주문 알림, 결제 알림, 리뷰 알림, 전체 알림 조회 API 구현.
-service: 알림 관련 비즈니스 로직.
-repository: 알림 데이터 CRUD.
-entity: 알림 엔티티 정의.
-dto: 요청/응답 DTO 정의.
-exception: 알림 관련 커스텀 예외 처리.
-```
-
-## 공통 모듈 (common)
-```
-config: 공통 설정 (예: Spring Security, CORS 설정).
-util: 공통적으로 사용하는 유틸리티 클래스.
-error: 전역 예외 처리, 에러 코드 관리.
-base: 공통적으로 상속되는 엔티티나 DTO 클래스 정의.
-```
-
-- 확장성 고려.
-- 각 도메인은 독립적이며 기능 추가/변경 시 특정 패키지에 집중 가능.
-- common 패키지는 모든 도메인에서 활용 가능한 공통 기능 제공.
-- 도메인에 맞는 커스텀 예외 및 DTO 설계로 코드 품질 유지.
+- 주문 알림
+- 결제 알림
+- 리뷰 알림
+- 전체 알림 조회
