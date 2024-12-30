@@ -6,7 +6,7 @@
 
 [요구 사항 분석 Ver.1](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D-Ver.1)
 
-## [📝git 전략](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BGit%5D-Git-%EC%A0%84%EB%9E%B5)
+[git 전략](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BGit%5D-Git-%EC%A0%84%EB%9E%B5)
 
 ## 👩🏽‍🏫 멘토링 일지
 - [24-12-28](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9012%E2%80%9028)
