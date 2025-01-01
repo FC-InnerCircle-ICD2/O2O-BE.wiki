@@ -1,0 +1,38 @@
+```
+시퀀스 다이어그램 브레인 스토밍
+```
+## 최해혁
+![음식 주문 시스템 시퀀스 다이어그램](https://github.com/user-attachments/assets/6d81453e-112e-45fa-8d02-ba070aac9403)
+```
+title 음식 주문 시스템 시퀀스 다이어그램
+
+사용자(Client) -> Authentication Service: 로그인 요청 (아이디/비밀번호)
+Authentication Service -> Main Database: 사용자 인증 정보 확인
+Main Database --> Authentication Service: 사용자 정보 반환
+Authentication Service --> 사용자(Client): 로그인 성공 (JWT 토큰 발급)
+
+사용자(Client) -> Search Service: 음식점 검색 요청 (위치 정보 포함)
+Search Service -> Caching Service: 캐시된 검색 결과 조회
+Caching Service --> Search Service: 캐시된 데이터 없음
+Search Service -> Geo Database: 위치 기반 음식점 데이터 검색
+Geo Database --> Search Service: 음식점 검색 결과 반환
+Search Service -> Caching Service: 검색 결과를 캐싱
+Search Service --> 사용자(Client): 검색 결과 반환
+
+사용자(Client) -> Order Service: 주문 생성 요청 (음식점 ID, 메뉴 정보, 사용자 정보 포함)
+Order Service -> Authentication Service: 사용자 정보 검증 (JWT 토큰 확인)
+Authentication Service --> Order Service: 사용자 인증 성공
+Order Service -> Main Database: 주문 정보 저장
+Order Service -> Payment Gateway: 결제 요청 (결제 정보 포함)
+Payment Gateway --> Order Service: 결제 성공 응답
+Order Service -> Main Database: 결제 상태 업데이트
+Order Service -> Notification Service: 주문 상태 변경 알림 (WebSocket 전송)
+Notification Service --> 사용자(Client): 주문 상태 알림 (결제 완료)
+
+사용자(Client) -> Notification Service: 주문 상태 실시간 확인 요청
+Notification Service -> Order Service: 최신 주문 상태 조회
+Order Service -> Main Database: 주문 상태 확인
+Main Database --> Order Service: 주문 상태 반환
+Order Service --> Notification Service: 최신 주문 상태 반환
+Notification Service --> 사용자(Client): 최신 주문 상태 실시간 반환
+```
