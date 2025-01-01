@@ -36,3 +36,6 @@ Main Database --> Order Service: 주문 상태 반환
 Order Service --> Notification Service: 최신 주문 상태 반환
 Notification Service --> 사용자(Client): 최신 주문 상태 실시간 반환
 ```
+
+## 신용진
+![image (5)](https://github.com/user-attachments/assets/9fcf21bd-bbae-48ac-87b8-f6af12eb22f4)
