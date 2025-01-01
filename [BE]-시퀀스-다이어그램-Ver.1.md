@@ -3,7 +3,7 @@
 ```
 ## 최해혁
 ![음식 주문 시스템 시퀀스 다이어그램](https://github.com/user-attachments/assets/6d81453e-112e-45fa-8d02-ba070aac9403)
-```
+```java
 title 음식 주문 시스템 시퀀스 다이어그램
 
 사용자(Client) -> Authentication Service: 로그인 요청 (아이디/비밀번호)
@@ -38,4 +38,11 @@ Notification Service --> 사용자(Client): 최신 주문 상태 실시간 반�
 ```
 
 ## 신용진
-![image (5)](https://github.com/user-attachments/assets/9fcf21bd-bbae-48ac-87b8-f6af12eb22f4)
+<img width="1220" alt="image (4)" src="https://github.com/user-attachments/assets/9fcf21bd-bbae-48ac-87b8-f6af12eb22f4" />   
+
+## 강민성
+<img width="1220" alt="image" src="https://github.com/user-attachments/assets/aa319719-6f3e-4aa4-a3d4-3e8c9142b4ae" />
+<img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/75e1d855-ed16-430d-9c2b-3cb008a8691a" />
+<img width="1220" alt="image (2)" src="https://github.com/user-attachments/assets/2e80f39d-958a-4d8d-ac8e-96d05a6cfd6c" />
+<img width="1220" alt="image (3)" src="https://github.com/user-attachments/assets/a0df6390-4eff-4e79-9e29-114e89a2e024" />
+<img width="1220" alt="image (4)" src="https://github.com/user-attachments/assets/9c80419b-79e3-46b6-9721-48933629b4e9" />
