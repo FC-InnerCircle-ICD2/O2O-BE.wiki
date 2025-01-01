@@ -1,5 +1,5 @@
 ```
-인프라 아키텍처 브레인 스토밍
+인프라 다이어그램 브레인 스토밍
 ```
 ## 한해용
 <img width="1095" alt="image (3)" src="https://github.com/user-attachments/assets/6a812016-3789-44a0-96f7-695c77838eb2" />
