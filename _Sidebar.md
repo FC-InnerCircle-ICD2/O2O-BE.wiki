@@ -11,7 +11,8 @@
 
 ## 🔀 다이어그램
 ### 🖇️ 시퀀스 다이어그램
-[시퀀스 다이어그램 Ver.1](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-Ver.1)
+[시퀀스 다이어그램 Ver.1](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-Ver.1)   
+[시퀀스 다이어그램 Ver.2](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-Ver.2)
 ### 📲 컴포넌트 다이어그램
 [컴포넌트 다이어그램 Ver.1](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-Ver.1)
 ### 🗄️ 인프라 다이어그램
