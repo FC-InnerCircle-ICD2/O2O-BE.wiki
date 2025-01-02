@@ -9,5 +9,7 @@
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/66d58796-8bfb-44b0-aa73-c812f6326ec7" />
 
 ## 매장 (store)
+<img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/bb8f5499-c43a-4bc8-a2b6-4abf7a7557a8" />
 
 ## 리뷰 (review)
+<img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/83187f27-4676-434e-9f61-c1ec1662bc71" />
