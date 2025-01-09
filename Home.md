@@ -5,4 +5,3 @@
 
 ## 프로젝트 기술 스택 🧑‍💻
 ### 백엔드
-![image](https://github.com/user-attachments/assets/eadd0d5a-aec7-4d8e-9913-458f8ab9e0ed)
