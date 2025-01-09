@@ -6,7 +6,7 @@
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/75e1d855-ed16-430d-9c2b-3cb008a8691a" />
 
 ## 주문 (order)
-<img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/66d58796-8bfb-44b0-aa73-c812f6326ec7" />
+<img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/2069337f-9f31-43bc-9c26-30a36af56b0a" />
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/429f94ab-1f44-4e65-9857-a76ad1b71c40" />
 
 ## 매장 (store)
