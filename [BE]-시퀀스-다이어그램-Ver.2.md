@@ -26,4 +26,4 @@ redis key에 user 를 넣는 것은 비효율적인 거 같다. 한 명의 user 
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/83187f27-4676-434e-9f61-c1ec1662bc71" />
 
 ### 멘토링 코멘트
-서비스가 하나의 애플리케이션에 있는 것인지 표현을 해주면 좋을 거 같다. 네모 박스에 색을 표한하여 인프라(store-mongo, store-redis)는 어떻게 통신하는지 추가되면 좋을 거 같다.
+서비스가 하나의 어플리케이션에 있는건지 API 통신인지를 구별해주면 좋을 것 같다.
