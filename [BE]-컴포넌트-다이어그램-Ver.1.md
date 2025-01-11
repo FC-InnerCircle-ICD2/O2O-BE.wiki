@@ -34,6 +34,9 @@
 ## 신용진
 <img width="1220" alt="image (4)" src="https://github.com/user-attachments/assets/f2d4b311-a1ef-421b-8bab-8be32d0f3574" />
 
+### 멘토링 코멘트
+- 모듈 간의 의존 관계를 표현해보려고 하신거 같은데, 한눈에 봤을 때 이해하기 어려운 것 같다. 하나의 네모 박스는 모듈이다 정도만 명시해놔도 될 거 같다. 
+
 ## 박수현
 <img alt="스크린샷 2024-12-28 오후 1 58 55" src="https://github.com/user-attachments/assets/2f401c62-786a-4e2f-819b-5bfdc6bdf19c" />
 
