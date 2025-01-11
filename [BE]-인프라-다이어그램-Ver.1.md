@@ -17,3 +17,6 @@
 
 ## 최다솔
 <img width="1095" alt="image (3)" src="https://github.com/user-attachments/assets/1d5a5fcf-15af-4013-ace8-5ac225e2d5c1" />
+
+### 멘토링 코멘트
+- 어떤 식으로 인프라를 구성할 것인지 눈에 잘 들어오는 다이어그램이라 피드백이 없었다.
