@@ -46,6 +46,9 @@ Notification Service --> 사용자(Client): 최신 주문 상태 실시간 반�
 ## 박수현
 <img width="1220" alt="스크린샷 2025-01-02 오후 10 15 29" src="https://github.com/user-attachments/assets/f4c53e8c-63fd-4b30-9101-e071d9339357" />
 
+### 멘토링 코멘트
+- 코멘트 없음
+
 ## 신용진
 <img width="1220" alt="image (4)" src="https://github.com/user-attachments/assets/9fcf21bd-bbae-48ac-87b8-f6af12eb22f4" />   
 
