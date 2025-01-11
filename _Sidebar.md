@@ -10,6 +10,8 @@
 [프로젝트 구조 Ver.2](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-Ver.2)   
 [프로젝트 구조 Ver.3](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-Ver.3)
 
+[ERD 문서화](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BDB%5D-ERD-%EB%AC%B8%EC%84%9C%ED%99%94)
+
 ## 🔀 다이어그램
 ### 🖇️ 시퀀스 다이어그램
 [시퀀스 다이어그램 Ver.1](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-Ver.1)   
