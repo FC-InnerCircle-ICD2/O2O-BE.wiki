@@ -40,5 +40,12 @@
 ## 박수현
 <img alt="스크린샷 2024-12-28 오후 1 58 55" src="https://github.com/user-attachments/assets/2f401c62-786a-4e2f-819b-5bfdc6bdf19c" />
 
+### 멘토링 코멘트
+- rdb, redis, mongoDB, frontEnd, 사용자, 점주 이러한 것들을 하나의 전체 다이어그램으로 넣어서 그려보면 훨씬 한눈에 서비스 파악이 될 거 같다.
+- 아파트 설계를 한다면 아파트 한 동이 아닌 전체 아파트 단지 설계도 같은 느낌으로 진행해보면 좋을 거 같다.
+
 ## 강민성
 <img width="1220" alt="image (6)" src="https://github.com/user-attachments/assets/2a7c67b8-456a-41e9-9b5a-97720deb069f" />
+
+### 멘토링 코멘트
+- 사용자와 점주 입장에서 어떤 컴포넌트를 사용하는지 각각 다를 거 같은데, 그런 것들을 표현해주면 좋을 거 같다.
