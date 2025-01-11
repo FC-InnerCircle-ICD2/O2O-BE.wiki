@@ -4,8 +4,19 @@
 ## 박희찬
 <img alt="image" src="https://github.com/user-attachments/assets/c348ad03-93f1-4666-b3bc-d14bebd88a52" />
 
+### 멘토링 코멘트
+- `이벤트를 놓쳤을 때 어떻게 할까?` 에 대한 부분도 설계에 필요할 거 같다.
+- `파란색 부분(async 하거나 이벤트 리스너)`은 실패한 경우에 시퀀스도 표현하면 좋을 거 같다.
+- `검색`, `주문`, `로그인`으로 액션이 나눠져 있는데 해당 액션의 화살표 색깔을 동일하게 가져가면 좋을 거 같다.
+- 검색 트래픽이 들어왔을 때, Redis 에 계속 업데이트하는 것보다 MongoDB, ElasticSearch 를 바라보고 이중적으로 사용하는 것이 좋을 거 같다.
+- 동일한 트랜잭션으로 묶여있는 건 동일한 화살표 색으로 표현하면 좋을 거 같다. 예를 들어, DB 조회에 실패했을 때 트랜잭션 롤백을 해줘야 하는 경우, 결제 요청이 들어왔을 때 실패를 하는 경우를 표현해 주는 것이 좋을 거 같다.
+
 ## 한해용
 <img width="1220" alt="image (4)" src="https://github.com/user-attachments/assets/41785d1e-ea4f-4b0b-bac8-c515bdc45355" />
+
+### 멘토링 코멘트
+- 화살표가 조금 난잡해서 직각 화살표같은 것으로 표현해줘도 좋을 거 같다.
+- 인프라 레이어 같은 경우 다른 색의 박스를 사용해주면 좋을 거 같다.
 
 ## 최해혁
 <img width="1220" alt="image (4)" src="https://github.com/user-attachments/assets/c9849698-b8a3-4eb2-926d-b9fcc0db988d" />   
@@ -17,6 +28,7 @@
 3. Notification Service <---> Order Service : 주문 상태 변경 시 실시간 알림 전송   
 4. Search Service <---> Geo Database : 위치 기반 데이터 검색 요청 및 응답   
 ```
+
 ## 신용진
 <img width="1220" alt="image (4)" src="https://github.com/user-attachments/assets/f2d4b311-a1ef-421b-8bab-8be32d0f3574" />
 
