@@ -59,3 +59,9 @@ Notification Service --> 사용자(Client): 최신 주문 상태 실시간 반�
 <img width="1220" alt="image (2)" src="https://github.com/user-attachments/assets/2e80f39d-958a-4d8d-ac8e-96d05a6cfd6c" />
 <img width="1220" alt="image (3)" src="https://github.com/user-attachments/assets/a0df6390-4eff-4e79-9e29-114e89a2e024" />
 <img width="1220" alt="image (4)" src="https://github.com/user-attachments/assets/9c80419b-79e3-46b6-9721-48933629b4e9" />
+
+### 멘토링 코멘트
+- 역할별로 나눠서 각각 시퀀스를 그린 것이 좋은 거 같다.
+- 트랜잭션 박스로 프로세스 시작부터 종료 지점까지 같이 명시해 주면 좋을 거 같다.
+- 요청 성공과 실패와 같은 경우의 수를 표현할 때 섹션을 분리하여 표현해주면 좋을 거 같다.
+- DB 는 있었는데, Cache 가 없었다. Cache 를 사용하는 곳엔 Cache 를 포함하는 것도 좋지 않을까 생각한다.
