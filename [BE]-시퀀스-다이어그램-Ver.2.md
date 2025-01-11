@@ -5,9 +5,19 @@
 <img width="1220" alt="image" src="https://github.com/user-attachments/assets/aa319719-6f3e-4aa4-a3d4-3e8c9142b4ae" />
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/75e1d855-ed16-430d-9c2b-3cb008a8691a" />
 
+### 질문 사항
+#### 멘토닝 회사에서의 로그인 방식은 어떻게 구현되어 있는지
+
 ## 주문 (order)
-<img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/2069337f-9f31-43bc-9c26-30a36af56b0a" />
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/429f94ab-1f44-4e65-9857-a76ad1b71c40" />
+
+### 질문 사항
+#### 주문에 대해서 주문이 진행 중에 따라 `조리중`, `배달 시작`, `배달 완료` 등의 상태 변경은 SSE 로 처리하는 것이 좋은지, 주기적인 요청을 통해 상태를 변경해주는 것이 좋은지
+
+
+### 멘토링 코멘트
+- 정석적인 시퀀스 다이어그램.
+- 다만, DB 가 표현되어 있지 않아서 주문 요청이 와서 주문을 언제 주문 처리해서 저장을 하는 것인지 잘 모르겠다. 그래서 DB 추가해서 저장 같은 것을 표현해주면 좋을 것 같다. 
 
 ## 매장 (store)
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/bb8f5499-c43a-4bc8-a2b6-4abf7a7557a8" />
