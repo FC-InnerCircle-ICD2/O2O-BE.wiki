@@ -28,6 +28,9 @@
 4. Search Service <---> Geo Database : 위치 기반 데이터 검색 요청 및 응답   
 ```
 
+### 멘토링 코멘트
+- 어떤 내용인지 이해하기 어렵다.
+
 ## 신용진
 <img width="1220" alt="image (4)" src="https://github.com/user-attachments/assets/f2d4b311-a1ef-421b-8bab-8be32d0f3574" />
 
