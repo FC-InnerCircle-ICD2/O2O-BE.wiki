@@ -8,16 +8,19 @@
 ### 질문 사항
 #### 멘토닝 회사에서의 로그인 방식은 어떻게 구현되어 있는지
 
+---
+
 ## 주문 (order)
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/429f94ab-1f44-4e65-9857-a76ad1b71c40" />
 
 ### 질문 사항
 #### 주문에 대해서 주문이 진행 중에 따라 `조리중`, `배달 시작`, `배달 완료` 등의 상태 변경은 SSE 로 처리하는 것이 좋은지, 주기적인 요청을 통해 상태를 변경해주는 것이 좋은지
 
-
 ### 멘토링 코멘트
 - 정석적인 시퀀스 다이어그램.
 - 다만, DB 가 표현되어 있지 않아서 주문 요청이 와서 주문을 언제 주문 처리해서 저장을 하는 것인지 잘 모르겠다. 그래서 DB 추가해서 저장 같은 것을 표현해주면 좋을 것 같다. 
+
+---
 
 ## 매장 (store)
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/bb8f5499-c43a-4bc8-a2b6-4abf7a7557a8" />
@@ -31,6 +34,8 @@ redis key에 user 를 넣는 것은 비효율적인 거 같다. 한 명의 user 
 
 ### 멘토링 코멘트
 캐시 Hit 와 Miss 를 각각 나눠놓은 것이 좋은 거 같다.
+
+---
 
 ## 리뷰 (review)
 <img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/83187f27-4676-434e-9f61-c1ec1662bc71" />
