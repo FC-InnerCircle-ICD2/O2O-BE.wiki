@@ -5,7 +5,8 @@
 <img width="1095" alt="image (3)" src="https://github.com/user-attachments/assets/6a812016-3789-44a0-96f7-695c77838eb2" />
 
 ### 멘토링 코멘트
-- 피드백 내용 없음.
+- 화살표가 조금 난잡해서 직각 화살표같은 것으로 표현해줘도 좋을 거 같다.
+- 인프라 레이어 같은 경우 다른 색의 박스를 사용해주면 좋을 거 같다.
 
 ## 김승빈
 <img width="1095" alt="image (3)" src="https://github.com/user-attachments/assets/b916e8e5-dde2-4e23-b66d-47cda2dd5c84" />
