@@ -45,3 +45,13 @@ Git Template 설정 - [Git Template](https://ye-ryung.tistory.com/111)
 
 모듈이 추가될 때, 추가된 모듈을 자동으로 찾아서 CI 가 돌아갈 수 있도록 수정
 ```
+
+## 🌳 Branch Naming Role
+### main, develop 
+main 과 develop 브랜치는 본래 이름 그대로 사용한다.
+
+### feature
+`feature/기능요약` : feature/common, feature/shop, feature/order
+
+### release
+`release/v버전` : release/v0.0.1
