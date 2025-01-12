@@ -1,5 +1,10 @@
 ## ERD 문서화
-### ERD
+### ⚠️ 변경사항
+변경 사항이 있는 경우 `ERD`와 `상세 설명`을 수정하고 변경 내용을 적어주세요. 변경 내용 작성 예시)   
+`1. 25-01-12 : TB_ORDER 테이블 DELIVERY_TIME 컬럼 추가`   
+`2. 25-01-13 : TB_STORE 스키마 STORE_ID 명칭 변경`   
+
+### 📚 ERD
 ```mermaid
 erDiagram
     TB_ORDER {
@@ -113,3 +118,94 @@ erDiagram
         String JIBUN_ADDRESS "지번주소"
     }
 ```
+
+### 📋 상세 설명
+#### TB_ORDER
+| 컬럼명          | 데이터 타입 | 설명           |
+|-----------------|-------------|----------------|
+| ID              | Long (PK)   | 주문ID         |
+| STORE_ID        | String      | 점포ID         |
+| ROAD_ADDRESS    | String      | 도로명주소     |
+| JIBUN_ADDRESS   | String      | 지번주소       |
+| STATUS          | String      | 주문상태       |
+| ORDER_TIME      | String      | 주문시간       |
+| TYPE            | String      | 배송여부       |
+| IS_DELETED      | String      | 삭제여부       |
+| DELIVERY_TIME   | String      | 배달예상시간   |
+
+#### TB_ORDER_DETAIL
+| 컬럼명              | 데이터 타입 | 설명           |
+|---------------------|-------------|----------------|
+| ID                  | String (PK) | 주문내역ID     |
+| ORDER_ID            | String      | 주문ID         |
+| PRICE               | String      | 금액           |
+| PRODUCT_ID          | String      | 상품ID         |
+| PRODUCT_NAME        | String      | 상품이름       |
+| PRODUCT_QUANTITY    | String      | 상품수량       |
+| PRODUCT_PRICE       | String      | 상품가격       |
+
+#### TB_ORDER_OPTION
+| 컬럼명                  | 데이터 타입 | 설명               |
+|-------------------------|-------------|--------------------|
+| ID                      | String (PK) | 주문옵션ID         |
+| PRODUCT_OPTION_ID       | String      | 상품옵션ID         |
+| PRODUCT_OPTION_NAME     | String      | 상품옵션이름       |
+| PRODUCT_OPTION_PRICE    | String      | 상품옵션가격       |
+
+#### TB_STORE
+| 컬럼명                | 데이터 타입 | 설명           |
+|-----------------------|-------------|----------------|
+| ID                    | Long (PK)   | 점포ID         |
+| NAME                  | String      | 점포이름       |
+| ADDRESS               | String      | 점포주소       |
+| LATITUDE              | String      | 위도           |
+| LONGITUDE             | String      | 경도           |
+| BORDER                | String      | 주문범위       |
+| OWNER_ID              | String      | 점포주         |
+| TEL                   | String      | 전화번호       |
+| IMAGE_THUMBNAIL       | String      | 이미지썸네일   |
+| IMAGE_MAIN            | String      | 상세이미지     |
+| STATUS                | String      | 가게상태       |
+| BREAKTIME             | String      | 브레이크타임   |
+| ROAD_ADDRESS          | String      | 도로명주소     |
+| JIBUN_ADDRESS         | String      | 지번주소       |
+| CATEGORY              | String      | 카테고리       |
+
+#### TB_STORE_MENU_CATEGORY
+| 컬럼명                | 데이터 타입 | 설명           |
+|-----------------------|-------------|----------------|
+| ID                    | Long (PK)   | 메뉴카테고리ID |
+| NAME                  | String      | 이름           |
+| STORE_ID              | Long        | 점포ID         |
+
+#### TB_MENU
+| 컬럼명                | 데이터 타입 | 설명           |
+|-----------------------|-------------|----------------|
+| ID                    | Long (PK)   | 메뉴ID         |
+| NAME                  | String      | 이름           |
+| PRICE                 | String      | 가격           |
+| DESC                  | String      | 설명           |
+| IMG_URL               | String      | 이미지         |
+| IS_SOLDED_OUT         | String      | 품절여부       |
+| IS_HIDED              | String      | 숨김여부       |
+| STORE_ID              | String      | 점포ID         |
+
+#### TB_MENU_OPTION_GROUP
+| 컬럼명                | 데이터 타입 | 설명           |
+|-----------------------|-------------|----------------|
+| ID                    | Long (PK)   | 옵션그룹ID     |
+| NAME                  | String      | 이름           |
+| MENU_ID               | String      | 메뉴ID         |
+| MIN_SEL               | String      | 최소개수       |
+| MAX_SEL               | String      | 최대개수       |
+| ORDER                 | String      | 순서           |
+
+#### TB_MENU_OPTION
+| 컬럼명                | 데이터 타입 | 설명           |
+|-----------------------|-------------|----------------|
+| ID                    | Long (PK)   | 옵션ID         |
+| NAME                  | String      | 이름           |
+| PRICE                 | String      | 가격           |
+| OPTION_GROUP_ID       | String      | 옵션그룹ID     |
+| IS_SOLD_OUT           | String      | 품절여부       |
+| ORDER                 | String      | 순서           |
