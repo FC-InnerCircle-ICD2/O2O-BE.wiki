@@ -55,3 +55,6 @@ main 과 develop 브랜치는 본래 이름 그대로 사용한다.
 
 ### release
 `release/v버전` : release/v0.0.1
+
+### hotfix
+`hotfix/오류발견버전` : hotfix/v0.0.1
