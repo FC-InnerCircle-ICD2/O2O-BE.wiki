@@ -88,7 +88,7 @@ erDiagram
         Long ID "옵션ID"
         String NAME "이름"
         String PRICE "가격"
-        String OPTION_GROUP_ID "옵션그룹ID"
+        Long OPTION_GROUP_ID "옵션그룹ID"
         String IS_SOLD_OUT "품절여부"
         String ORDER "순서"
     }
@@ -206,6 +206,6 @@ erDiagram
 | ID                    | Long (PK)   | 옵션ID         |
 | NAME                  | String      | 이름           |
 | PRICE                 | String      | 가격           |
-| OPTION_GROUP_ID       | String      | 옵션그룹ID     |
+| OPTION_GROUP_ID       | Long        | 옵션그룹ID     |
 | IS_SOLD_OUT           | String      | 품절여부       |
 | ORDER                 | String      | 순서           |
