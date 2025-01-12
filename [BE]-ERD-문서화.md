@@ -6,6 +6,7 @@
 
 ### 📚 ERD
 ```mermaid
+%%{init: {'themeVariables': {'graphWidth': '1200', 'graphHeight': '1200'}}}%%
 erDiagram
     TB_ORDER {
         Long ID "주문ID"
