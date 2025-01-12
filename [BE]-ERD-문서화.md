@@ -203,7 +203,20 @@ erDiagram
     }
 ```
 
-### 📚 Review 상세설명
+### 📋 Review 상세설명
+#### TB_REVIEW
+| 컬럼명                | 데이터 타입 | 설명           |
+|-----------------------|-------------|----------------|
+| ID                    | Long (PK)   | 리뷰ID         |
+| CONTENT               | String      | 리뷰내용       |
+| GRADE                 | String      | 평점           |
+| TASTE                 | String      | 맛             |
+| AMOUNT                | String      | 수량           |
+| IMAGE                 | String      | 이미지         |
+| USER_ID               | String      | 사용자ID       |
+| ORDER_ID              | String      | 주문ID         |
+| STORE_ID              | String      | 점포ID         |
+| IS_DELIVERY_STF       | String      | 배달만족       |
 
 ### 📚 Member ERD
 ```mermaid
@@ -220,3 +233,17 @@ erDiagram
         String JIBUN_ADDRESS "지번주소"
     }
 ```
+
+### 📋 Member 상세설명
+#### TB_MEMBER
+| 컬럼명              | 데이터 타입 | 설명           |
+|---------------------|-------------|----------------|
+| ID                  | Long        | 사용자ID       |
+| USERNAME            | String      | 실명           |
+| NICK_NAME           | String      | 닉네임         |
+| SIG_NAME            | String      | 아이디         |
+| ROLE                | String      | 권한           |
+| PASSWORD            | String      | 비밀번호       |
+| STATUS              | String      | 상태           |
+| ROAD_ADDRESS        | String      | 도로명주소     |
+| JIBUN_ADDRESS       | String      | 지번주소       |
