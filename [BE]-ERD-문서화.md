@@ -3,30 +3,113 @@
 ```mermaid
 erDiagram
     TB_ORDER {
-        Long ID
-        String STORE_ID
-        String ROAD_ADDRESS
-        String JIBUN_ADDRESS
-        String STATUS
-        String ORDER_TIME
-        String TYPE
-        String IS_DELETED
-        String DELIVERY_TIME
+        Long ID "주문ID"
+        String STORE_ID "점포ID"
+        String ROAD_ADDRESS "도로명주소"
+        String JIBUN_ADDRESS "지번주소"
+        String STATUS "주문상태"
+        String ORDER_TIME "주문시간"
+        String TYPE "배송여부"
+        String IS_DELETED "삭제여부"
+        String DELIVERY_TIME "배달예상시간"
     }
 
     TB_ORDER_DETAIL {
-        String ID
-        String orderId
-        String PRICE
-        String PRODUCT_ID
-        String PRODUCT_NAME
-        String PRODUCT_QUANTITY
-        String PRODUCT_PRICE
+        String ID "주문내역ID"
+        String ORDER_ID "주문ID"
+        String PRICE "금액"
+        String PRODUCT_ID "상품ID"
+        String PRODUCT_NAME "상품이름"
+        String PRODUCT_QUANTITY "상품수량"
+        String PRODUCT_PRICE "상품가격"
     }
+
     TB_ORDER_OPTION {
-        String ID
-        String PRODUCT_OPTION_ID
-        String PRODUCT_OPTION_NAME
-        String PRODUCT_OPTION_PRICE
+        String ID "주문옵션ID"
+        String PRODUCT_OPTION_ID "상품옵션ID"
+        String PRODUCT_OPTION_NAME "상품옵션이름"
+        String PRODUCT_OPTION_PRICE "상품옵션가격"
+    }
+```
+```mermaid
+erDiagram
+    TB_STORE {
+        Long ID "점포ID"
+        String NAME "점포이름"
+        String ADDRESS "점포주소"
+        String LATITUDE "위도"
+        String LONGITUDE "경도"
+        String BORDER "주문범위"
+        String OWNER_ID "점포주"
+        String TEL "전화번호"
+        String IMAGE_THUMBNAIL "이미지썸네일"
+        String IMAGE_MAIN "상세이미지"
+        String STATUS "가게상태"
+        String BREAKTIME "브레이크타임"
+        String ROAD_ADDRESS "도로명주소"
+        String JIBUN_ADDRESS "지번주소"
+        String CATEGORY "카테고리"
+    }
+
+    TB_STORE_MENU_CATEGORY {
+        Long ID "메뉴카테고리ID"
+        String NAME "이름"
+        Long STORE_ID "점포ID"
+    }
+
+    TB_MENU {
+        Long ID "메뉴ID"
+        String NAME "이름"
+        String PRICE "가격"
+        String DESC "설명"
+        String IMG_URL "이미지"
+        String IS_SOLDED_OUT "품절여부"
+        String IS_HIDED "숨김여부"
+        String STORE_ID "점포ID"
+    }
+
+    TB_MENU_OPTION_GROUP {
+        Long ID "옵션그룹ID"
+        String NAME "이름"
+        String MENU_ID "메뉴ID"
+        String MIN_SEL "최소개수"
+        String MAX_SEL "최대개수"
+        String ORDER "순서"
+    }
+
+    TB_MENU_OPTION {
+        Long ID "옵션ID"
+        String NAME "이름"
+        String PRICE "가격"
+        String OPTION_GROUP_ID "옵션그룹ID"
+        String IS_SOLD_OUT "품절여부"
+        String ORDER "순서"
+    }
+```
+```mermaid
+erDiagram
+    TB_REVIEW {
+        Long ID "리뷰ID"
+        String CONTENT "리뷰내용"
+        String GRADE "평점"
+        String TASTE "맛"
+        String AMOUNT "수량"
+        String IMAGE "이미지"
+        String USER_ID "사용자ID"
+        String ORDER_ID "주문ID"
+        String STORE_ID "점포ID"
+        String IS_DELIVERY_STF "배달만족"
+    }
+
+    TB_MEMBER {
+        Long ID "사용자ID"
+        String USERNAME "실명"
+        String NICK_NAME "닉네임"
+        String SIG_NAME "아이디"
+        String ROLE "권한"
+        String PASSWORD "비밀번호"
+        String STATUS "상태"
+        String ROAD_ADDRESS "도로명주소"
+        String JIBUN_ADDRESS "지번주소"
     }
 ```
