@@ -238,7 +238,7 @@ erDiagram
 #### TB_MEMBER
 | 컬럼명              | 데이터 타입 | 설명           |
 |---------------------|-------------|----------------|
-| ID                  | Long        | 사용자ID       |
+| ID                  | Long (PK)   | 사용자ID       |
 | USERNAME            | String      | 실명           |
 | NICK_NAME           | String      | 닉네임         |
 | SIG_NAME            | String      | 아이디         |
