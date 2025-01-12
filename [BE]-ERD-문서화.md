@@ -38,6 +38,7 @@ erDiagram
     }
 ```
 ```mermaid
+%%{init: {'themeVariables': {'graphWidth': '1200', 'graphHeight': '900'}}}%%
 erDiagram
     TB_STORE {
         Long ID "점포ID"
