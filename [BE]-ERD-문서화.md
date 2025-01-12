@@ -6,7 +6,6 @@
 
 ### 📚 ERD
 ```mermaid
-%%{init: {'themeVariables': {'graphWidth': '1200', 'graphHeight': '1200'}}}%%
 erDiagram
     TB_ORDER {
         Long ID "주문ID"
@@ -38,7 +37,6 @@ erDiagram
     }
 ```
 ```mermaid
-%%{init: {'themeVariables': {'graphWidth': '1200', 'graphHeight': '900'}}}%%
 erDiagram
     TB_STORE {
         Long ID "점포ID"
@@ -83,7 +81,9 @@ erDiagram
         String MAX_SEL "최대개수"
         String ORDER "순서"
     }
-
+```
+```mermaid
+erDiagram
     TB_MENU_OPTION {
         Long ID "옵션ID"
         String NAME "이름"
@@ -92,9 +92,7 @@ erDiagram
         String IS_SOLD_OUT "품절여부"
         String ORDER "순서"
     }
-```
-```mermaid
-erDiagram
+
     TB_REVIEW {
         Long ID "리뷰ID"
         String CONTENT "리뷰내용"
