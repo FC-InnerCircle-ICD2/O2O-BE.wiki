@@ -51,10 +51,10 @@ Git Template 설정 - [Git Template](https://ye-ryung.tistory.com/111)
 main 과 develop 브랜치는 본래 이름 그대로 사용한다.
 
 ### feature
-`feature/기능요약` : feature/common, feature/shop, feature/order
+`feature/기능요약` : feature/common, feature/shop, feature/order, ...
 
 ### release
-`release/v버전` : release/v0.0.1
+`release/v버전` : release/v0.0.1, ...
 
 ### hotfix
-`hotfix/오류발견버전` : hotfix/v0.0.1
+`hotfix/오류발견버전` : hotfix/v0.0.1, ...
