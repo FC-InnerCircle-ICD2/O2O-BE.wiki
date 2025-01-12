@@ -8,7 +8,7 @@
 ---
 
 ## 주문 (order)
-<img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/429f94ab-1f44-4e65-9857-a76ad1b71c40" />
+<img width="1220" alt="image (1)" src="https://github.com/user-attachments/assets/78e4d513-dbfc-4a31-bb39-7c3a1185c2c2" />
 
 ### 질문 사항
 #### 주문에 대해서 주문이 진행 중에 따라 `조리중`, `배달 시작`, `배달 완료` 등의 상태 변경은 SSE 로 처리하는 것이 좋은지, 주기적인 요청을 통해 상태를 변경해주는 것이 좋은지
