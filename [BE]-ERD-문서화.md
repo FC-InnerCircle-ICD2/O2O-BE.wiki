@@ -76,7 +76,7 @@ erDiagram
     TB_MENU_OPTION_GROUP {
         Long ID "옵션그룹ID"
         String NAME "이름"
-        String MENU_ID "메뉴ID"
+        Long MENU_ID "메뉴ID"
         String MIN_SEL "최소개수"
         String MAX_SEL "최대개수"
         String ORDER "순서"
@@ -195,7 +195,7 @@ erDiagram
 |-----------------------|-------------|----------------|
 | ID                    | Long (PK)   | 옵션그룹ID     |
 | NAME                  | String      | 이름           |
-| MENU_ID               | String      | 메뉴ID         |
+| MENU_ID               | Long        | 메뉴ID         |
 | MIN_SEL               | String      | 최소개수       |
 | MAX_SEL               | String      | 최대개수       |
 | ORDER                 | String      | 순서           |
