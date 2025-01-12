@@ -4,7 +4,7 @@
 `1. 25-01-12 : TB_ORDER 테이블 DELIVERY_TIME 컬럼 추가`   
 `2. 25-01-13 : TB_STORE 스키마 STORE_ID 명칭 변경`   
 
-### 📚 ERD
+### 📚 Order ERD
 ```mermaid
 erDiagram
     TB_ORDER {
@@ -36,6 +36,40 @@ erDiagram
         String PRODUCT_OPTION_PRICE "상품옵션가격"
     }
 ```
+### 📋 Order 상세 설명
+#### TB_ORDER
+| 컬럼명          | 데이터 타입 | 설명           |
+|-----------------|-------------|----------------|
+| ID              | Long (PK)   | 주문ID         |
+| STORE_ID        | String      | 점포ID         |
+| ROAD_ADDRESS    | String      | 도로명주소     |
+| JIBUN_ADDRESS   | String      | 지번주소       |
+| STATUS          | String      | 주문상태       |
+| ORDER_TIME      | String      | 주문시간       |
+| TYPE            | String      | 배송여부       |
+| IS_DELETED      | String      | 삭제여부       |
+| DELIVERY_TIME   | String      | 배달예상시간   |
+
+#### TB_ORDER_DETAIL
+| 컬럼명              | 데이터 타입 | 설명           |
+|---------------------|-------------|----------------|
+| ID                  | String (PK) | 주문내역ID     |
+| ORDER_ID            | String      | 주문ID         |
+| PRICE               | String      | 금액           |
+| PRODUCT_ID          | String      | 상품ID         |
+| PRODUCT_NAME        | String      | 상품이름       |
+| PRODUCT_QUANTITY    | String      | 상품수량       |
+| PRODUCT_PRICE       | String      | 상품가격       |
+
+#### TB_ORDER_OPTION
+| 컬럼명                  | 데이터 타입 | 설명               |
+|-------------------------|-------------|--------------------|
+| ID                      | String (PK) | 주문옵션ID         |
+| PRODUCT_OPTION_ID       | String      | 상품옵션ID         |
+| PRODUCT_OPTION_NAME     | String      | 상품옵션이름       |
+| PRODUCT_OPTION_PRICE    | String      | 상품옵션가격       |
+
+### 📚 Store ERD
 ```mermaid
 erDiagram
     TB_STORE {
@@ -72,7 +106,9 @@ erDiagram
         String IS_HIDED "숨김여부"
         String STORE_ID "점포ID"
     }
-
+```
+```mermaid
+erDiagram
     TB_MENU_OPTION_GROUP {
         Long ID "옵션그룹ID"
         String NAME "이름"
@@ -81,9 +117,7 @@ erDiagram
         String MAX_SEL "최대개수"
         String ORDER "순서"
     }
-```
-```mermaid
-erDiagram
+
     TB_MENU_OPTION {
         Long ID "옵션ID"
         String NAME "이름"
@@ -92,66 +126,8 @@ erDiagram
         String IS_SOLD_OUT "품절여부"
         String ORDER "순서"
     }
-
-    TB_REVIEW {
-        Long ID "리뷰ID"
-        String CONTENT "리뷰내용"
-        String GRADE "평점"
-        String TASTE "맛"
-        String AMOUNT "수량"
-        String IMAGE "이미지"
-        String USER_ID "사용자ID"
-        String ORDER_ID "주문ID"
-        String STORE_ID "점포ID"
-        String IS_DELIVERY_STF "배달만족"
-    }
-
-    TB_MEMBER {
-        Long ID "사용자ID"
-        String USERNAME "실명"
-        String NICK_NAME "닉네임"
-        String SIG_NAME "아이디"
-        String ROLE "권한"
-        String PASSWORD "비밀번호"
-        String STATUS "상태"
-        String ROAD_ADDRESS "도로명주소"
-        String JIBUN_ADDRESS "지번주소"
-    }
 ```
-
-### 📋 상세 설명
-#### TB_ORDER
-| 컬럼명          | 데이터 타입 | 설명           |
-|-----------------|-------------|----------------|
-| ID              | Long (PK)   | 주문ID         |
-| STORE_ID        | String      | 점포ID         |
-| ROAD_ADDRESS    | String      | 도로명주소     |
-| JIBUN_ADDRESS   | String      | 지번주소       |
-| STATUS          | String      | 주문상태       |
-| ORDER_TIME      | String      | 주문시간       |
-| TYPE            | String      | 배송여부       |
-| IS_DELETED      | String      | 삭제여부       |
-| DELIVERY_TIME   | String      | 배달예상시간   |
-
-#### TB_ORDER_DETAIL
-| 컬럼명              | 데이터 타입 | 설명           |
-|---------------------|-------------|----------------|
-| ID                  | String (PK) | 주문내역ID     |
-| ORDER_ID            | String      | 주문ID         |
-| PRICE               | String      | 금액           |
-| PRODUCT_ID          | String      | 상품ID         |
-| PRODUCT_NAME        | String      | 상품이름       |
-| PRODUCT_QUANTITY    | String      | 상품수량       |
-| PRODUCT_PRICE       | String      | 상품가격       |
-
-#### TB_ORDER_OPTION
-| 컬럼명                  | 데이터 타입 | 설명               |
-|-------------------------|-------------|--------------------|
-| ID                      | String (PK) | 주문옵션ID         |
-| PRODUCT_OPTION_ID       | String      | 상품옵션ID         |
-| PRODUCT_OPTION_NAME     | String      | 상품옵션이름       |
-| PRODUCT_OPTION_PRICE    | String      | 상품옵션가격       |
-
+### 📋 Store 상세 설명
 #### TB_STORE
 | 컬럼명                | 데이터 타입 | 설명           |
 |-----------------------|-------------|----------------|
@@ -209,3 +185,38 @@ erDiagram
 | OPTION_GROUP_ID       | Long        | 옵션그룹ID     |
 | IS_SOLD_OUT           | String      | 품절여부       |
 | ORDER                 | String      | 순서           |
+
+### 📚 Review ERD
+```mermaid
+erDiagram
+    TB_REVIEW {
+        Long ID "리뷰ID"
+        String CONTENT "리뷰내용"
+        String GRADE "평점"
+        String TASTE "맛"
+        String AMOUNT "수량"
+        String IMAGE "이미지"
+        String USER_ID "사용자ID"
+        String ORDER_ID "주문ID"
+        String STORE_ID "점포ID"
+        String IS_DELIVERY_STF "배달만족"
+    }
+```
+
+### 📚 Review 상세설명
+
+### 📚 Member ERD
+```mermaid
+erDiagram
+    TB_MEMBER {
+        Long ID "사용자ID"
+        String USERNAME "실명"
+        String NICK_NAME "닉네임"
+        String SIG_NAME "아이디"
+        String ROLE "권한"
+        String PASSWORD "비밀번호"
+        String STATUS "상태"
+        String ROAD_ADDRESS "도로명주소"
+        String JIBUN_ADDRESS "지번주소"
+    }
+```
