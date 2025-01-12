@@ -4,6 +4,8 @@
 `1. 25-01-12 : TB_ORDER 테이블 DELIVERY_TIME 컬럼 추가`   
 `2. 25-01-13 : TB_STORE 스키마 STORE_ID 명칭 변경`   
 
+---
+
 ### 📚 Order ERD
 ```mermaid
 erDiagram
@@ -69,6 +71,8 @@ erDiagram
 | PRODUCT_OPTION_NAME     | String      | 상품옵션이름       |
 | PRODUCT_OPTION_PRICE    | String      | 상품옵션가격       |
 
+---
+
 ### 📚 Store ERD
 ```mermaid
 erDiagram
@@ -127,6 +131,7 @@ erDiagram
         String ORDER "순서"
     }
 ```
+
 ### 📋 Store 상세 설명
 #### TB_STORE
 | 컬럼명                | 데이터 타입 | 설명           |
@@ -186,6 +191,8 @@ erDiagram
 | IS_SOLD_OUT           | String      | 품절여부       |
 | ORDER                 | String      | 순서           |
 
+---
+
 ### 📚 Review ERD
 ```mermaid
 erDiagram
@@ -217,6 +224,8 @@ erDiagram
 | ORDER_ID              | String      | 주문ID         |
 | STORE_ID              | String      | 점포ID         |
 | IS_DELIVERY_STF       | String      | 배달만족       |
+
+---
 
 ### 📚 Member ERD
 ```mermaid
