@@ -3,6 +3,7 @@
 변경 사항이 있는 경우 `ERD`와 `상세 설명`을 수정하고 변경 내용을 적어주세요. 변경 내용 작성 예시)   
 `1. 25-01-12 : TB_ORDER 테이블 DELIVERY_TIME 컬럼 추가`   
 `2. 25-01-13 : TB_STORE 스키마 STORE_ID 명칭 변경`   
+`3. 25-01-13 : TB_ORDER 테이블 ORDER_ID 타입 Long -> String으로 변경`
 
 ---
 
@@ -10,7 +11,7 @@
 ```mermaid
 erDiagram
     TB_ORDER {
-        Long ID "주문ID"
+        String ID "주문ID"
         String STORE_ID "점포ID"
         String ROAD_ADDRESS "도로명주소"
         String JIBUN_ADDRESS "지번주소"
