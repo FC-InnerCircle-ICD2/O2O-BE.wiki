@@ -43,7 +43,7 @@ erDiagram
 #### TB_ORDER
 | 컬럼명          | 데이터 타입 | 설명           |
 |-----------------|-------------|----------------|
-| ID              | Long (PK)   | 주문ID         |
+| ID              | String (PK) | 주문ID         |
 | STORE_ID        | String      | 점포ID         |
 | ROAD_ADDRESS    | String      | 도로명주소     |
 | JIBUN_ADDRESS   | String      | 지번주소       |
