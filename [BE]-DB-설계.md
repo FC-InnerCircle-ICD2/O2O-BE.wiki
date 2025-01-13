@@ -3,7 +3,7 @@
 변경 사항이 있는 경우 `ERD`와 `상세 설명`을 수정하고 변경 내용을 적어주세요. 변경 내용 작성 예시)   
 `1. 25-01-12 : TB_ORDER 테이블 DELIVERY_TIME 컬럼 추가`   
 `2. 25-01-13 : TB_STORE 스키마 STORE_ID 명칭 변경`   
-`3. 25-01-13 : TB_ORDER 테이블 ORDER_ID 타입 Long -> String으로 변경`
+`3. 25-01-13 : ORDER쪽 ID 타입들 String/Long->Long 변경, 가격/수량 String->Long 변경`
 
 ---
 
@@ -11,8 +11,8 @@
 ```mermaid
 erDiagram
     TB_ORDER {
-        String ID "주문ID"
-        String STORE_ID "점포ID"
+        Long ID "주문ID"
+        Long STORE_ID "점포ID"
         String ROAD_ADDRESS "도로명주소"
         String JIBUN_ADDRESS "지번주소"
         String STATUS "주문상태"
@@ -23,28 +23,28 @@ erDiagram
     }
 
     TB_ORDER_DETAIL {
-        String ID "주문내역ID"
-        String ORDER_ID "주문ID"
-        String PRICE "금액"
-        String PRODUCT_ID "상품ID"
+        Long ID "주문내역ID"
+        Long ORDER_ID "주문ID"
+        Long PRICE "금액"
+        Long PRODUCT_ID "상품ID"
         String PRODUCT_NAME "상품이름"
-        String PRODUCT_QUANTITY "상품수량"
-        String PRODUCT_PRICE "상품가격"
+        Long PRODUCT_QUANTITY "상품수량"
+        Long PRODUCT_PRICE "상품가격"
     }
 
     TB_ORDER_OPTION {
-        String ID "주문옵션ID"
-        String PRODUCT_OPTION_ID "상품옵션ID"
+        Long ID "주문옵션ID"
+        Long PRODUCT_OPTION_ID "상품옵션ID"
         String PRODUCT_OPTION_NAME "상품옵션이름"
-        String PRODUCT_OPTION_PRICE "상품옵션가격"
+        Long PRODUCT_OPTION_PRICE "상품옵션가격"
     }
 ```
 ### 📋 Order 상세 설명
 #### TB_ORDER
 | 컬럼명          | 데이터 타입 | 설명           |
 |-----------------|-------------|----------------|
-| ID              | String (PK) | 주문ID         |
-| STORE_ID        | String      | 점포ID         |
+| ID              | Long (PK) | 주문ID         |
+| STORE_ID        | Long      | 점포ID         |
 | ROAD_ADDRESS    | String      | 도로명주소     |
 | JIBUN_ADDRESS   | String      | 지번주소       |
 | STATUS          | String      | 주문상태       |
@@ -56,21 +56,21 @@ erDiagram
 #### TB_ORDER_DETAIL
 | 컬럼명              | 데이터 타입 | 설명           |
 |---------------------|-------------|----------------|
-| ID                  | String (PK) | 주문내역ID     |
-| ORDER_ID            | String      | 주문ID         |
-| PRICE               | String      | 금액           |
-| PRODUCT_ID          | String      | 상품ID         |
+| ID                  | Long (PK) | 주문내역ID     |
+| ORDER_ID            | Long      | 주문ID         |
+| PRICE               | Long      | 금액           |
+| PRODUCT_ID          | Long      | 상품ID         |
 | PRODUCT_NAME        | String      | 상품이름       |
-| PRODUCT_QUANTITY    | String      | 상품수량       |
-| PRODUCT_PRICE       | String      | 상품가격       |
+| PRODUCT_QUANTITY    | Long      | 상품수량       |
+| PRODUCT_PRICE       | Long      | 상품가격       |
 
 #### TB_ORDER_OPTION
 | 컬럼명                  | 데이터 타입 | 설명               |
 |-------------------------|-------------|--------------------|
-| ID                      | String (PK) | 주문옵션ID         |
-| PRODUCT_OPTION_ID       | String      | 상품옵션ID         |
+| ID                      | Long (PK) | 주문옵션ID         |
+| PRODUCT_OPTION_ID       | Long      | 상품옵션ID         |
 | PRODUCT_OPTION_NAME     | String      | 상품옵션이름       |
-| PRODUCT_OPTION_PRICE    | String      | 상품옵션가격       |
+| PRODUCT_OPTION_PRICE    | Long      | 상품옵션가격       |
 
 ---
 
