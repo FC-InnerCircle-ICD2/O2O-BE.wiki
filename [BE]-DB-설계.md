@@ -99,7 +99,7 @@ erDiagram
     TB_STORE_MENU_CATEGORY {
         Long ID "메뉴카테고리ID"
         String NAME "이름"
-        Long STORE_ID "점포ID"
+        String STORE_ID "점포ID"
     }
 
     TB_MENU {
@@ -128,7 +128,7 @@ erDiagram
         Long ID "옵션ID"
         String NAME "이름"
         String PRICE "가격"
-        Long MENU_OPTION_GROUP_ID "메뉴옵션그룹ID"
+        String MENU_OPTION_GROUP_ID "메뉴옵션그룹ID"
         String IS_SOLD_OUT "품절여부"
         String ORDER "순서"
     }
@@ -159,7 +159,7 @@ erDiagram
 |-----------------------|-------------|----------------|
 | ID                    | Long (PK)   | 메뉴카테고리ID |
 | NAME                  | String      | 이름           |
-| STORE_ID              | Long        | 점포ID         |
+| STORE_ID              | String      | 점포ID         |
 
 #### TB_MENU
 | 컬럼명                | 데이터 타입 | 설명           |
@@ -178,7 +178,7 @@ erDiagram
 |-----------------------|-------------|----------------|
 | ID                    | Long (PK)   | 옵션그룹ID     |
 | NAME                  | String      | 이름           |
-| MENU_ID               | Long        | 메뉴ID         |
+| MENU_ID               | String      | 메뉴ID         |
 | MIN_SEL               | String      | 최소개수       |
 | MAX_SEL               | String      | 최대개수       |
 | ORDER                 | String      | 순서           |
@@ -189,7 +189,7 @@ erDiagram
 | ID                    | Long (PK)   | 옵션ID         |
 | NAME                  | String      | 이름           |
 | PRICE                 | String      | 가격           |
-| MENU_OPTION_GROUP_ID  | Long        | 메뉴옵션그룹ID |
+| MENU_OPTION_GROUP_ID  | String      | 메뉴옵션그룹ID |
 | IS_SOLD_OUT           | String      | 품절여부       |
 | ORDER                 | String      | 순서           |
 
