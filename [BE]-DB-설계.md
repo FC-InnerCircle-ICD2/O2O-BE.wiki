@@ -3,7 +3,7 @@
 변경 사항이 있는 경우 `ERD`와 `상세 설명`을 수정하고 변경 내용을 적어주세요. 변경 내용 작성 예시)   
 `1. 25-01-12 22:30 : TB_ORDER 테이블 DELIVERY_TIME 컬럼 추가`   
 `2. 25-01-13 09:10 : TB_STORE 스키마 STORE_ID 명칭 변경`   
-`3. 25-01-13 22:00 : ORDER쪽 ID 타입들 String/Long->Long 변경, 가격/수량 String->Long 변경`
+`3. 25-01-13 22:00 : ORDER쪽 ID 타입들 String/Long->Long 변경, 가격/수량 String->Long 변경`    
 `4. 25-01-13 22:53 : TB_STORE_MENU_CATEGORY 스키마 추가`
 
 ---
