@@ -16,6 +16,13 @@ Git Template 설정 - [Git Template](https://ye-ryung.tistory.com/111)
 [Body] (본문)
 ```
 
+이슈번호가 없다면,   
+```
+[Type] [Title]
+# 한줄 띄우기
+[Body] (본문)
+```
+
 ### [Type] 입력 목록
 1. `Feat` : 새로운 기능 추가
 2. `Fix` : 오류 해결
