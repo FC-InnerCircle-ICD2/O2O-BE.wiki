@@ -103,7 +103,7 @@ erDiagram
 ---
 
 ### 📚 Store ERD
-<img width="700" height="700" alt="image (1)" src="https://github.com/user-attachments/assets/b971878a-1a8e-4e95-831a-17a05eef4342" />
+<img width="900" height="700" alt="image (1)" src="https://github.com/user-attachments/assets/33c5f473-9556-40a9-9288-da6bc4c17735" />
 
 ### 📋 Store 상세 설명
 #### StoreDocument
