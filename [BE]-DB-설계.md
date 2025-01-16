@@ -29,7 +29,7 @@ erDiagram
     }
 
     ORDER_MENU {
-        BIGINT ID "주문내역ID"
+        BIGINT ID "주문메뉴ID"
         VARCHAR ORDER_ID "주문ID"
         VARCHAR MENU_ID "메뉴ID"
         VARCHAR MENU_NAME "메뉴이름"
@@ -41,16 +41,16 @@ erDiagram
 ```mermaid
 erDiagram
     ORDER_MENU_OPTION_GROUP {
-        BIGINT ID "주문옵션그룹ID"
-        BIGINT ORDER_MENU_ID "주문내역ID"
-        VARCHAR ORDER_MENU_OPTION_GROUP_NAME "주문옵션그룹이름"
+        BIGINT ID "주문메뉴옵션그룹ID"
+        BIGINT ORDER_MENU_ID "주문메뉴ID"
+        VARCHAR ORDER_MENU_OPTION_GROUP_NAME "주문메뉴옵션그룹이름"
     }
 
-    ORDER_OPTION {
-        Long ID "주문옵션ID"
-        Long PRODUCT_OPTION_ID "상품옵션ID"
-        String PRODUCT_OPTION_NAME "상품옵션이름"
-        Long PRODUCT_OPTION_PRICE "상품옵션가격"
+    ORDER_MENU_OPTION {
+        BIGINT ID "주문메뉴옵션ID"
+        BIGINT ORDER_OPTION_GROUP_ID "주문메뉴옵션그룹ID"
+        VARCHAR MENU_OPTION_NAME "메뉴옵션이름"
+        BIGINT MENU_OPTION_PRICE "메뉴옵션가격"
     }
 ```
 
@@ -77,7 +77,7 @@ erDiagram
 #### ORDER_MENU
 | 컬럼명              | 데이터 타입 | 설명           |
 |---------------------|-------------|----------------|
-| ID                  | BIGINT (PK) | 주문내역ID     |
+| ID                  | BIGINT (PK) | 주문메뉴ID     |
 | ORDER_ID            | VARCHAR     | 주문ID         |
 | MENU_ID             | VARCHAR     | 메뉴ID         |
 | MENU_NAME           | VARCHAR     | 메뉴이름       |
@@ -88,17 +88,17 @@ erDiagram
 #### ORDER_MENU_OPTION_GROUP
 | 컬럼명                  | 데이터 타입  | 설명               |
 |-------------------------|-------------|--------------------|
-| ID                      | BIGINT (PK) | 주문옵션그룹ID     |
-| ORDER_MENU_ID           | BIGINT      | 주문내역ID         |
-| ORDER_MENU_OPTION_GROUP_NAME | VARCHAR | 주문옵션그룹이름   |
+| ID                      | BIGINT (PK) | 주문메뉴옵션그룹ID  |
+| ORDER_MENU_ID           | BIGINT      | 주문메뉴ID          |
+| ORDER_MENU_OPTION_GROUP_NAME | VARCHAR | 주문메뉴옵션그룹이름 |
 
-#### ORDER_OPTION
+#### ORDER_MENU_OPTION
 | 컬럼명                  | 데이터 타입 | 설명               |
 |-------------------------|-------------|--------------------|
-| ID                      | Long (PK) | 주문옵션ID         |
-| PRODUCT_OPTION_ID       | Long      | 상품옵션ID         |
-| PRODUCT_OPTION_NAME     | String      | 상품옵션이름       |
-| PRODUCT_OPTION_PRICE    | Long      | 상품옵션가격       |
+| ID                      | BIGINT (PK) | 주문메뉴옵션ID     |
+| ORDER_OPTION_GROUP_ID   | BIGINT      | 주문메뉴옵션그룹ID |
+| MENU_OPTION_NAME        | String      | 메뉴옵션이름       |
+| MENU_OPTION_PRICE       | BIGINT      | 메뉴옵션가격       |
 
 ---
 
