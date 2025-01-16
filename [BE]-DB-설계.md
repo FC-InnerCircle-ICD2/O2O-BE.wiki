@@ -61,8 +61,9 @@ erDiagram
 | TYPE            | String      | 배송여부       |
 | IS_DELETED      | String      | 삭제여부       |
 | DELIVERY_COMPLETE_TIME   | LocalDateTime | 배달완료시간 |
-| DELIVERY_COMPLETE_TIME   | LocalDateTime | 배달완료시간 |
-| DELIVERY_COMPLETE_TIME   | LocalDateTime | 배달완료시간 |
+| ORDER_PRICE     | Long        | 주문금액 |
+| DELIVERY_PRICE  | Long        | 배송금액 |
+| DELIVERY_PRICE  | LocalDateTime | 결제금액 |
 
 #### TB_ORDER_DETAIL
 | 컬럼명              | 데이터 타입 | 설명           |
