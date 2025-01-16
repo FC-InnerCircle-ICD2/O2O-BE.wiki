@@ -11,72 +11,88 @@
 ```mermaid
 erDiagram
     ORDER {
-        String ID "주문ID"
-        String STORE_ID "점포ID"
-        Long USER_ID "사용자ID"
-        String ROAD_ADDRESS "도로명주소"
-        String JIBUN_ADDRESS "지번주소"
-        String DETAIL_ADDRESS "상세주소"
-        String TEL "핸드폰번호"
-        String STATUS "주문상태"
-        LocalDateTime ORDER_TIME "주문시간"
-        String TYPE "배송여부"
-        String IS_DELETED "삭제여부"
-        LocalDateTime DELIVERY_COMPLETE_TIME "배달완료시간"
-        Long ORDER_PRICE "주문금액"
-        Long DELIVERY_PRICE "배송금액"
-        Long PAYMENT_PRICE "결제금액"
+        VARCHAR ID "주문ID"
+        VARCHAR STORE_ID "점포ID"
+        BIGINT USER_ID "사용자ID"
+        VARCHAR ROAD_ADDRESS "도로명주소"
+        VARCHAR JIBUN_ADDRESS "지번주소"
+        VARCHAR DETAIL_ADDRESS "상세주소"
+        VARCHAR TEL "핸드폰번호"
+        VARCHAR STATUS "주문상태"
+        TIMESTAMP ORDER_TIME "주문시간"
+        VARCHAR TYPE "배송여부"
+        BOOLEAN IS_DELETED "삭제여부"
+        TIMESTAMP DELIVERY_COMPLETE_TIME "배달완료시간"
+        BIGINT ORDER_PRICE "주문금액"
+        BIGINT DELIVERY_PRICE "배송금액"
+        BIGINT PAYMENT_PRICE "결제금액"
     }
 
-    TB_ORDER_DETAIL {
-        Long ID "주문내역ID"
-        Long ORDER_ID "주문ID"
-        Long PRICE "금액"
-        Long PRODUCT_ID "상품ID"
-        String PRODUCT_NAME "상품이름"
-        Long PRODUCT_QUANTITY "상품수량"
-        Long PRODUCT_PRICE "상품가격"
+    ORDER_MENU {
+        BIGINT ID "주문내역ID"
+        VARCHAR ORDER_ID "주문ID"
+        VARCHAR MENU_ID "메뉴ID"
+        VARCHAR MENU_NAME "메뉴이름"
+        BIGINT MENU_QUANTITY "메뉴수량"
+        BIGINT MENU_PRICE "메뉴가격"
+        BIGINT TOTAL_PRICE "총가격"
+    }
+```
+```mermaid
+erDiagram
+    ORDER_MENU_OPTION_GROUP {
+        BIGINT ID "주문옵션그룹ID"
+        BIGINT ORDER_MENU_ID "주문내역ID"
+        VARCHAR ORDER_MENU_OPTION_GROUP_NAME "주문옵션그룹이름"
     }
 
-    TB_ORDER_OPTION {
+    ORDER_OPTION {
         Long ID "주문옵션ID"
         Long PRODUCT_OPTION_ID "상품옵션ID"
         String PRODUCT_OPTION_NAME "상품옵션이름"
         Long PRODUCT_OPTION_PRICE "상품옵션가격"
     }
 ```
+
 ### 📋 Order 상세 설명
 #### ORDER
 | 컬럼명          | 데이터 타입  | 설명           |
 |-----------------|-------------|----------------|
-| ID              | String (PK) | 주문ID         |
-| STORE_ID        | String      | 점포ID         |
-| USER_ID         | Long        | 사용자ID       |
-| ROAD_ADDRESS    | String      | 도로명주소     |
-| JIBUN_ADDRESS   | String      | 지번주소       |
-| DETAIL_ADDRESS  | String      | 상세주소       |
-| TEL             | String      | 핸드폰번호     |
-| STATUS          | String      | 주문상태       |
-| ORDER_TIME      | LocalDateTime | 주문시간       |
-| TYPE            | String      | 배송여부       |
-| IS_DELETED      | String      | 삭제여부       |
-| DELIVERY_COMPLETE_TIME   | LocalDateTime | 배달완료시간 |
-| ORDER_PRICE     | Long        | 주문금액 |
-| DELIVERY_PRICE  | Long        | 배송금액 |
-| DELIVERY_PRICE  | LocalDateTime | 결제금액 |
+| ID              | VARCHAR (PK) | 주문ID         |
+| STORE_ID        | VARCHAR      | 점포ID         |
+| USER_ID         | BIGINT       | 사용자ID       |
+| ROAD_ADDRESS    | VARCHAR      | 도로명주소     |
+| JIBUN_ADDRESS   | VARCHAR      | 지번주소       |
+| DETAIL_ADDRESS  | VARCHAR      | 상세주소       |
+| TEL             | VARCHAR      | 핸드폰번호     |
+| STATUS          | VARCHAR      | 주문상태       |
+| ORDER_TIME      | TIMESTAMP   | 주문시간       |
+| TYPE            | VARCHAR      | 배송여부       |
+| IS_DELETED      | BOOLEAN     | 삭제여부       |
+| DELIVERY_COMPLETE_TIME   | TIMESTAMP | 배달완료시간 |
+| ORDER_PRICE     | BIGINT        | 주문금액 |
+| DELIVERY_PRICE  | BIGINT        | 배송금액 |
+| DELIVERY_PRICE  | BIGINT        | 결제금액 |
 
-#### TB_ORDER_DETAIL
+#### ORDER_MENU
 | 컬럼명              | 데이터 타입 | 설명           |
 |---------------------|-------------|----------------|
-| ID                  | Long (PK) | 주문내역ID     |
-| ORDER_ID            | Long      | 주문ID         |
-| PRICE               | Long      | 금액           |
-| PRODUCT_ID          | Long      | 상품ID         |
-| PRODUCT_NAME        | String      | 상품이름       |
-| PRODUCT_QUANTITY    | Long      | 상품수량       |
-| PRODUCT_PRICE       | Long      | 상품가격       |
+| ID                  | BIGINT (PK) | 주문내역ID     |
+| ORDER_ID            | VARCHAR     | 주문ID         |
+| MENU_ID             | VARCHAR     | 메뉴ID         |
+| MENU_NAME           | VARCHAR     | 메뉴이름       |
+| MENU_QUANTITY       | BIGINT      | 메뉴수량       |
+| MENU_PRICE          | BIGINT      | 메뉴가격       |
+| TOTAL_PRICE         | BIGINT      | 총가격         |
 
-#### TB_ORDER_OPTION
+#### ORDER_MENU_OPTION_GROUP
+| 컬럼명                  | 데이터 타입  | 설명               |
+|-------------------------|-------------|--------------------|
+| ID                      | BIGINT (PK) | 주문옵션그룹ID     |
+| ORDER_MENU_ID           | BIGINT      | 주문내역ID         |
+| ORDER_MENU_OPTION_GROUP_NAME | VARCHAR | 주문옵션그룹이름   |
+
+#### ORDER_OPTION
 | 컬럼명                  | 데이터 타입 | 설명               |
 |-------------------------|-------------|--------------------|
 | ID                      | Long (PK) | 주문옵션ID         |
