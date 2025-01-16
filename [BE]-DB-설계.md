@@ -97,7 +97,7 @@ erDiagram
 |-------------------------|-------------|--------------------|
 | ID                      | BIGINT (PK) | 주문메뉴옵션ID     |
 | ORDER_OPTION_GROUP_ID   | BIGINT      | 주문메뉴옵션그룹ID |
-| MENU_OPTION_NAME        | String      | 메뉴옵션이름       |
+| MENU_OPTION_NAME        | VARCHAR     | 메뉴옵션이름       |
 | MENU_OPTION_PRICE       | BIGINT      | 메뉴옵션가격       |
 
 ---
