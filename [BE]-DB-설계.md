@@ -10,16 +10,22 @@
 ### 📚 Order ERD
 ```mermaid
 erDiagram
-    TB_ORDER {
-        Long ID "주문ID"
-        Long STORE_ID "점포ID"
+    ORDER {
+        String ID "주문ID"
+        String STORE_ID "점포ID"
+        Long USER_ID "사용자ID"
         String ROAD_ADDRESS "도로명주소"
         String JIBUN_ADDRESS "지번주소"
+        String DETAIL_ADDRESS "상세주소"
+        String TEL "핸드폰번호"
         String STATUS "주문상태"
-        String ORDER_TIME "주문시간"
+        LocalDateTime ORDER_TIME "주문시간"
         String TYPE "배송여부"
         String IS_DELETED "삭제여부"
-        String DELIVERY_TIME "배달예상시간"
+        LocalDateTime DELIVERY_COMPLETE_TIME "배달완료시간"
+        Long ORDER_PRICE "주문금액"
+        Long DELIVERY_PRICE "배송금액"
+        Long PAYMENT_PRICE "결제금액"
     }
 
     TB_ORDER_DETAIL {
@@ -40,18 +46,23 @@ erDiagram
     }
 ```
 ### 📋 Order 상세 설명
-#### TB_ORDER
-| 컬럼명          | 데이터 타입 | 설명           |
+#### ORDER
+| 컬럼명          | 데이터 타입  | 설명           |
 |-----------------|-------------|----------------|
-| ID              | Long (PK) | 주문ID         |
-| STORE_ID        | Long      | 점포ID         |
+| ID              | String (PK) | 주문ID         |
+| STORE_ID        | String      | 점포ID         |
+| USER_ID         | Long        | 사용자ID       |
 | ROAD_ADDRESS    | String      | 도로명주소     |
 | JIBUN_ADDRESS   | String      | 지번주소       |
+| DETAIL_ADDRESS  | String      | 상세주소       |
+| TEL             | String      | 핸드폰번호     |
 | STATUS          | String      | 주문상태       |
-| ORDER_TIME      | String      | 주문시간       |
+| ORDER_TIME      | LocalDateTime | 주문시간       |
 | TYPE            | String      | 배송여부       |
 | IS_DELETED      | String      | 삭제여부       |
-| DELIVERY_TIME   | String      | 배달예상시간   |
+| DELIVERY_COMPLETE_TIME   | LocalDateTime | 배달완료시간 |
+| DELIVERY_COMPLETE_TIME   | LocalDateTime | 배달완료시간 |
+| DELIVERY_COMPLETE_TIME   | LocalDateTime | 배달완료시간 |
 
 #### TB_ORDER_DETAIL
 | 컬럼명              | 데이터 타입 | 설명           |
