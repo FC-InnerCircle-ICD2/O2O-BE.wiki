@@ -175,7 +175,7 @@ erDiagram
 ### 📚 Review ERD
 ```mermaid
 erDiagram
-    TB_REVIEW {
+    REVIEW {
         Long ID "리뷰ID"
         String CONTENT "리뷰내용"
         String GRADE "평점"
@@ -190,7 +190,7 @@ erDiagram
 ```
 
 ### 📋 Review 상세설명
-#### TB_REVIEW
+#### REVIEW
 | 컬럼명                | 데이터 타입 | 설명           |
 |-----------------------|-------------|----------------|
 | ID                    | Long (PK)   | 리뷰ID         |
@@ -209,7 +209,7 @@ erDiagram
 ### 📚 Member ERD
 ```mermaid
 erDiagram
-    TB_MEMBER {
+    MEMBER {
         Long ID "사용자ID"
         String USERNAME "실명"
         String NICK_NAME "닉네임"
@@ -223,7 +223,7 @@ erDiagram
 ```
 
 ### 📋 Member 상세설명
-#### TB_MEMBER
+#### MEMBER
 | 컬럼명              | 데이터 타입 | 설명           |
 |---------------------|-------------|----------------|
 | ID                  | Long (PK)   | 사용자ID       |
