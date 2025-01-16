@@ -124,6 +124,7 @@ erDiagram
 | roadAddress           | String      | 도로명주소     |
 | jibunAddress          | String      | 지번주소       |
 | category              | String      | 카테고리       |
+| storeMenuCategoryDocument | Array   | 메뉴카테고리   |
 
 #### StoreMenuCategoryDocument
 | 컬럼명                | 데이터 타입 | 설명           |
@@ -131,6 +132,7 @@ erDiagram
 | id                    | String (PK) | 메뉴카테고리ID |
 | name                  | String      | 이름           |
 | storeId               | String      | 점포ID         |
+| menuDocument          | Array       | 메뉴           |
 | order                 | NumberLong  | 순서           |
 
 #### MenuDocument
@@ -144,6 +146,8 @@ erDiagram
 | isSoldOut             | Boolean     | 품절여부       |
 | isHided               | Boolean     | 숨김여부       |
 | storeId               | String      | 점포ID         |
+| menuOptionGroupDocument | Array      | 옵션그룹      |
+| order                 | NumberLong  | 순서           |
 
 #### MenuOptionGroupDocument
 | 컬럼명                | 데이터 타입 | 설명           |
@@ -153,6 +157,7 @@ erDiagram
 | menuId                | String      | 메뉴ID         |
 | minSel                | NumberInt   | 최소개수       |
 | maxSel                | NumberInt   | 최대개수       |
+| menuOptionDocument    | Array       | 옵션           |
 | order                 | NumberLong  | 순서           |
 
 #### MenuOptionDocument
