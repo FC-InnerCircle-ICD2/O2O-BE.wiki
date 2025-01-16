@@ -103,122 +103,67 @@ erDiagram
 ---
 
 ### 📚 Store ERD
-```mermaid
-erDiagram
-    TB_STORE {
-        Long ID "점포ID"
-        String NAME "점포이름"
-        String ADDRESS "점포주소"
-        String LATITUDE "위도"
-        String LONGITUDE "경도"
-        String BORDER "주문범위"
-        String OWNER_ID "점포주"
-        String TEL "전화번호"
-        String IMAGE_THUMBNAIL "이미지썸네일"
-        String IMAGE_MAIN "상세이미지"
-        String STATUS "가게상태"
-        String BREAKTIME "브레이크타임"
-        String ROAD_ADDRESS "도로명주소"
-        String JIBUN_ADDRESS "지번주소"
-        String CATEGORY "카테고리"
-    }
-
-    TB_STORE_MENU_CATEGORY {
-        Long ID "메뉴카테고리ID"
-        String NAME "이름"
-        String STORE_ID "점포ID"
-    }
-
-    TB_MENU {
-        Long ID "메뉴ID"
-        String NAME "이름"
-        String PRICE "가격"
-        String DESC "설명"
-        String IMG_URL "이미지"
-        String IS_SOLDED_OUT "품절여부"
-        String IS_HIDED "숨김여부"
-        String STORE_ID "점포ID"
-    }
-```
-```mermaid
-erDiagram
-    TB_MENU_OPTION_GROUP {
-        Long ID "옵션그룹ID"
-        String NAME "이름"
-        String MENU_ID "메뉴ID"
-        String MIN_SEL "최소개수"
-        String MAX_SEL "최대개수"
-        String ORDER "순서"
-    }
-
-    TB_MENU_OPTION {
-        Long ID "옵션ID"
-        String NAME "이름"
-        String PRICE "가격"
-        String MENU_OPTION_GROUP_ID "메뉴옵션그룹ID"
-        String IS_SOLD_OUT "품절여부"
-        String ORDER "순서"
-    }
-```
+<img width="700" height="700" alt="image (1)" src="https://github.com/user-attachments/assets/b971878a-1a8e-4e95-831a-17a05eef4342" />
 
 ### 📋 Store 상세 설명
-#### TB_STORE
+#### StoreDocument
 | 컬럼명                | 데이터 타입 | 설명           |
 |-----------------------|-------------|----------------|
-| ID                    | Long (PK)   | 점포ID         |
-| NAME                  | String      | 점포이름       |
-| ADDRESS               | String      | 점포주소       |
-| LATITUDE              | String      | 위도           |
-| LONGITUDE             | String      | 경도           |
-| BORDER                | String      | 주문범위       |
-| OWNER_ID              | String      | 점포주         |
-| TEL                   | String      | 전화번호       |
-| IMAGE_THUMBNAIL       | String      | 이미지썸네일   |
-| IMAGE_MAIN            | String      | 상세이미지     |
-| STATUS                | String      | 가게상태       |
-| BREAKTIME             | String      | 브레이크타임   |
-| ROAD_ADDRESS          | String      | 도로명주소     |
-| JIBUN_ADDRESS         | String      | 지번주소       |
-| CATEGORY              | String      | 카테고리       |
+| id                    | String (PK) | 점포ID         |
+| name                  | String      | 점포이름       |
+| address               | String      | 점포주소       |
+| latitude              | NumberDouble      | 위도           |
+| longitude             | NumberDouble      | 경도           |
+| border                | NumberInt   | 주문범위       |
+| ownerId               | String      | 점포주         |
+| tel                   | String      | 전화번호       |
+| imageThumbnail        | String      | 이미지썸네일   |
+| imageMain             | String      | 상세이미지     |
+| status                | String      | 가게상태       |
+| breakTime             | String      | 브레이크타임   |
+| roadAddress           | String      | 도로명주소     |
+| jibunAddress          | String      | 지번주소       |
+| category              | String      | 카테고리       |
 
-#### TB_STORE_MENU_CATEGORY
+#### StoreMenuCategoryDocument
 | 컬럼명                | 데이터 타입 | 설명           |
 |-----------------------|-------------|----------------|
-| ID                    | Long (PK)   | 메뉴카테고리ID |
-| NAME                  | String      | 이름           |
-| STORE_ID              | String      | 점포ID         |
+| id                    | String (PK) | 메뉴카테고리ID |
+| name                  | String      | 이름           |
+| storeId               | String      | 점포ID         |
+| order                 | NumberLong  | 순서           |
 
-#### TB_MENU
-| 컬럼명                | 데이터 타입 | 설명           |
+#### MenuDocument
+| 컬럼명                | 데이터 타입 | 설명            |
 |-----------------------|-------------|----------------|
-| ID                    | Long (PK)   | 메뉴ID         |
-| NAME                  | String      | 이름           |
-| PRICE                 | String      | 가격           |
-| DESC                  | String      | 설명           |
-| IMG_URL               | String      | 이미지         |
-| IS_SOLDED_OUT         | String      | 품절여부       |
-| IS_HIDED              | String      | 숨김여부       |
-| STORE_ID              | String      | 점포ID         |
+| id                    | String (PK) | 메뉴ID         |
+| name                  | String      | 이름           |
+| price                 | NumberLong  | 가격           |
+| desc                  | String      | 설명           |
+| imgUrl                | String      | 이미지         |
+| isSoldOut             | Boolean     | 품절여부       |
+| isHided               | Boolean     | 숨김여부       |
+| storeId               | String      | 점포ID         |
 
-#### TB_MENU_OPTION_GROUP
+#### MenuOptionGroupDocument
 | 컬럼명                | 데이터 타입 | 설명           |
 |-----------------------|-------------|----------------|
-| ID                    | Long (PK)   | 옵션그룹ID     |
-| NAME                  | String      | 이름           |
-| MENU_ID               | String      | 메뉴ID         |
-| MIN_SEL               | String      | 최소개수       |
-| MAX_SEL               | String      | 최대개수       |
-| ORDER                 | String      | 순서           |
+| id                    | String (PK) | 옵션그룹ID     |
+| name                  | String      | 이름           |
+| menuId                | String      | 메뉴ID         |
+| minSel                | NumberInt   | 최소개수       |
+| maxSel                | NumberInt   | 최대개수       |
+| order                 | NumberLong  | 순서           |
 
-#### TB_MENU_OPTION
+#### MenuOptionDocument
 | 컬럼명                | 데이터 타입 | 설명           |
 |-----------------------|-------------|----------------|
-| ID                    | Long (PK)   | 옵션ID         |
-| NAME                  | String      | 이름           |
-| PRICE                 | String      | 가격           |
-| MENU_OPTION_GROUP_ID  | String      | 메뉴옵션그룹ID |
-| IS_SOLD_OUT           | String      | 품절여부       |
-| ORDER                 | String      | 순서           |
+| id                    | String (PK) | 옵션ID         |
+| name                  | String      | 이름           |
+| price                 | NumberLong  | 가격           |
+| menuOptionGroupId     | String      | 메뉴옵션그룹ID |
+| isSoldOut             | Boolean     | 품절여부       |
+| order                 | NumberLong  | 순서           |
 
 ---
 
