@@ -4,6 +4,7 @@
 `1. 25-01-12 22:30 : TB_ORDER 테이블 DELIVERY_TIME 컬럼 추가`   
 `2. 25-01-13 09:10 : TB_STORE 스키마 STORE_ID 명칭 변경`   
 `3. 25-01-13 22:00 : ORDER쪽 ID 타입들 String/Long->Long 변경, 가격/수량 String->Long 변경`    
+`4. 25-01-19 13:30 : ORDER 테이블 ORDER_SUMMARY (주문내용요약) 컬럼 추가`
 
 ---
 
