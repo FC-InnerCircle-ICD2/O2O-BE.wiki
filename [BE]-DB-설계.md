@@ -147,10 +147,10 @@ erDiagram
 | price                 | NumberLong  | 가격           |
 | desc                  | String      | 설명           |
 | imgUrl                | String      | 이미지         |
-| isSoldOut             | Boolean     | 품절여부       |
-| isHided               | Boolean     | 숨김여부       |
+| isSoldOut             | String      | 품절여부       |
+| isHided               | String      | 숨김여부       |
 | storeId               | String      | 점포ID         |
-| menuOptionGroupDocument | Array      | 옵션그룹      |
+| menuOptionGroupDocument | Array     | 옵션그룹       |
 | order                 | NumberLong  | 순서           |
 
 #### MenuOptionGroupDocument
