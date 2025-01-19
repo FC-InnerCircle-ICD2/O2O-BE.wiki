@@ -18,7 +18,7 @@ erDiagram
         VARCHAR JIBUN_ADDRESS "지번주소"
         VARCHAR DETAIL_ADDRESS "상세주소"
         VARCHAR TEL "핸드폰번호"
-        VARCHAR ORDER_SUMMARY "주문요약"
+        VARCHAR ORDER_SUMMARY "주문내용요약"
         VARCHAR STATUS "주문상태"
         TIMESTAMP ORDER_TIME "주문시간"
         VARCHAR TYPE "배송여부"
