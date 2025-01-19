@@ -18,6 +18,7 @@ erDiagram
         VARCHAR JIBUN_ADDRESS "지번주소"
         VARCHAR DETAIL_ADDRESS "상세주소"
         VARCHAR TEL "핸드폰번호"
+        VARCHAR ORDER_SUMMARY "주문요약"
         VARCHAR STATUS "주문상태"
         TIMESTAMP ORDER_TIME "주문시간"
         VARCHAR TYPE "배송여부"
@@ -65,14 +66,15 @@ erDiagram
 | JIBUN_ADDRESS   | VARCHAR      | 지번주소       |
 | DETAIL_ADDRESS  | VARCHAR      | 상세주소       |
 | TEL             | VARCHAR      | 핸드폰번호     |
+| ORDER_SUMMARY   | VARCHAR      | 주문내용요약   |
 | STATUS          | VARCHAR      | 주문상태       |
-| ORDER_TIME      | TIMESTAMP   | 주문시간       |
+| ORDER_TIME      | TIMESTAMP    | 주문시간       |
 | TYPE            | VARCHAR      | 배송여부       |
-| IS_DELETED      | BOOLEAN     | 삭제여부       |
+| IS_DELETED      | BOOLEAN      | 삭제여부       |
 | DELIVERY_COMPLETE_TIME   | TIMESTAMP | 배달완료시간 |
-| ORDER_PRICE     | BIGINT        | 주문금액 |
-| DELIVERY_PRICE  | BIGINT        | 배송금액 |
-| DELIVERY_PRICE  | BIGINT        | 결제금액 |
+| ORDER_PRICE     | BIGINT       | 주문금액       |
+| DELIVERY_PRICE  | BIGINT       | 배송금액       |
+| DELIVERY_PRICE  | BIGINT       | 결제금액       |
 
 #### ORDER_MENU
 | 컬럼명              | 데이터 타입 | 설명           |
