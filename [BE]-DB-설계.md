@@ -22,6 +22,7 @@ erDiagram
         VARCHAR STATUS "주문상태"
         TIMESTAMP ORDER_TIME "주문시간"
         VARCHAR TYPE "배송여부"
+        BIGINT PAYMENT_ID "결제ID"
         BOOLEAN IS_DELETED "삭제여부"
         TIMESTAMP DELIVERY_COMPLETE_TIME "배달완료시간"
         BIGINT ORDER_PRICE "주문금액"
@@ -70,6 +71,7 @@ erDiagram
 | STATUS          | VARCHAR      | 주문상태       |
 | ORDER_TIME      | TIMESTAMP    | 주문시간       |
 | TYPE            | VARCHAR      | 배송여부       |
+| PAYMENT_ID      | BIGINT       | 결제ID         |
 | IS_DELETED      | BOOLEAN      | 삭제여부       |
 | DELIVERY_COMPLETE_TIME   | TIMESTAMP | 배달완료시간 |
 | ORDER_PRICE     | BIGINT       | 주문금액       |
