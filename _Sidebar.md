@@ -30,3 +30,4 @@
 - [25-01-04](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-25%E2%80%9001%E2%80%9004)
 - [25-01-07](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-25%E2%80%9001%E2%80%9007)
 - [25-01-11](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-25%E2%80%9001%E2%80%9011)
+- [25-01-14](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-25%E2%80%9001%E2%80%9014)
