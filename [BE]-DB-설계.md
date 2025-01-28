@@ -214,7 +214,7 @@ erDiagram
 ### 📚 Member ERD
 ```mermaid
 erDiagram
-    MEMBER {
+    MEMBERS {
         BIGINT ID "사용자ID"
         String ROLE "권한"
         String STATE "상태"
@@ -227,7 +227,7 @@ erDiagram
 ```
 
 ### 📋 Member 상세설명
-#### MEMBER
+#### MEMBERS
 | 컬럼명              | 데이터 타입 | 설명           |
 |---------------------|-------------|----------------|
 | ID                  | BIGINT (PK) | 사용자ID       |
