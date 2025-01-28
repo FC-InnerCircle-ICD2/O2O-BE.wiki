@@ -215,15 +215,14 @@ erDiagram
 ```mermaid
 erDiagram
     MEMBER {
-        Long ID "사용자ID"
-        String USERNAME "실명"
-        String NICK_NAME "닉네임"
-        String SIG_NAME "아이디"
+        BIGINT ID "사용자ID"
         String ROLE "권한"
+        String STATE "상태"
+        String SIGN_NAME "아이디"
         String PASSWORD "비밀번호"
-        String STATUS "상태"
-        String ROAD_ADDRESS "도로명주소"
-        String JIBUN_ADDRESS "지번주소"
+        String USER_NAME "실명"
+        String NICK_NAME "닉네임"
+        String PHONE "핸드폰번호"
     }
 ```
 
@@ -231,12 +230,11 @@ erDiagram
 #### MEMBER
 | 컬럼명              | 데이터 타입 | 설명           |
 |---------------------|-------------|----------------|
-| ID                  | Long (PK)   | 사용자ID       |
-| USERNAME            | String      | 실명           |
-| NICK_NAME           | String      | 닉네임         |
-| SIG_NAME            | String      | 아이디         |
-| ROLE                | String      | 권한           |
-| PASSWORD            | String      | 비밀번호       |
-| STATUS              | String      | 상태           |
-| ROAD_ADDRESS        | String      | 도로명주소     |
-| JIBUN_ADDRESS       | String      | 지번주소       |
+| ID                  | BIGINT (PK) | 사용자ID       |
+| ROLE                | VARCHAR     | 권한           |
+| STATE               | VARCHAR     | 상태           |
+| SIGN_NAME           | VARCHAR     | 아이디         |
+| PASSWORD            | VARCHAR     | 비밀번호       |
+| USER_NAME           | VARCHAR     | 실명           |
+| NICK_NAME           | VARCHAR     | 닉네임         |
+| PHONE               | VARCHAR     | 핸드폰번호     |
