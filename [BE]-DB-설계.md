@@ -185,16 +185,18 @@ erDiagram
 ```mermaid
 erDiagram
     REVIEW {
-        Long ID "리뷰ID"
-        String CONTENT "리뷰내용"
-        String GRADE "평점"
-        String TASTE "맛"
-        String AMOUNT "수량"
-        String IMAGE "이미지"
-        String USER_ID "사용자ID"
-        String ORDER_ID "주문ID"
-        String STORE_ID "점포ID"
-        String IS_DELIVERY_STF "배달만족"
+        BIGINT ID "리뷰ID"
+        VARCHAR ORDER_ID "주문ID"
+        BIGINT USER_ID "사용자ID"
+        VARCHAR STORE_ID "점포ID"
+        VARCHAR CLIENT_REVIEW_CONTENT "리뷰내용"
+        BIGINT TOTAL_SCORE "리뷰점수"
+        BIGINT TASTE_SCORE "맛점수"
+        BIGINT QUANTITY_SCORE "양점수"
+        VARCHAR REPRESENTATIVE_IMAGE_URI "리뷰이미지"
+        VARCHAR DELIVERY_QUALITY "배달퀄리티"
+        BIGINT ADMIN_USER_ID "점주ID"
+        VARCHAR ADMIN_REVIEW_CONTENT "점주리뷰내용"
     }
 ```
 
@@ -202,16 +204,18 @@ erDiagram
 #### REVIEW
 | 컬럼명                | 데이터 타입 | 설명           |
 |-----------------------|-------------|----------------|
-| ID                    | Long (PK)   | 리뷰ID         |
-| CONTENT               | String      | 리뷰내용       |
-| GRADE                 | String      | 평점           |
-| TASTE                 | String      | 맛             |
-| AMOUNT                | String      | 수량           |
-| IMAGE                 | String      | 이미지         |
-| USER_ID               | String      | 사용자ID       |
-| ORDER_ID              | String      | 주문ID         |
-| STORE_ID              | String      | 점포ID         |
-| IS_DELIVERY_STF       | String      | 배달만족       |
+| ID                    | BIGINT (PK) | 리뷰ID         |
+| ORDER_ID              | VARCHAR     | 주문ID         |
+| USER_ID               | BIGINT      | 사용자ID       |
+| STORE_ID              | VARCHAR     | 점포ID         |
+| CLIENT_REVIEW_CONTENT | VARCHAR     | 리뷰내용       |
+| TOTAL_SCORE           | BIGINT      | 리뷰점수       |
+| TASTE_SCORE           | BIGINT      | 맛점수         |
+| QUANTITY_SCORE        | BIGINT      | 양점수         |
+| REPRESENTATIVE_IMAGE_URI | VARCHAR  | 리뷰이미지     |
+| DELIVERY_QUALITY      | VARCHAR     | 배달퀄리티     |
+| ADMIN_USER_ID         | BIGINT      | 점주ID         |
+| ADMIN_REVIEW_CONTENT  | VARCHAR     | 점주리뷰내용   |
 
 ---
 
