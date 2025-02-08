@@ -29,6 +29,8 @@ erDiagram
         BIGINT ORDER_PRICE "주문금액"
         BIGINT DELIVERY_PRICE "배송금액"
         BIGINT PAYMENT_PRICE "결제금액"
+        BOOLEAN EXCLUDING_SPOON_AND_FORK "수저, 포크 포함 여부"
+        VARCHAR REQUEST_TO_RIDER "라이더에게 요청 사항"
     }
 
     ORDER_MENU {
@@ -77,7 +79,9 @@ erDiagram
 | DELIVERY_COMPLETE_TIME   | TIMESTAMP | 배달완료시간 |
 | ORDER_PRICE     | BIGINT       | 주문금액       |
 | DELIVERY_PRICE  | BIGINT       | 배송금액       |
-| DELIVERY_PRICE  | BIGINT       | 결제금액       |
+| PAYMENT_PRICE   | BIGINT       | 결제금액       |
+| EXCLUDING_SPOON_AND_FORK | Boolean | 수저, 포크 포함 여부 |
+| REQUEST_TO_RIDER | VARCHAR | 라이더에게 요청 사항 |
 
 #### ORDER_MENU
 | 컬럼명              | 데이터 타입 | 설명           |
