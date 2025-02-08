@@ -80,7 +80,7 @@ erDiagram
 | ORDER_PRICE     | BIGINT       | 주문금액       |
 | DELIVERY_PRICE  | BIGINT       | 배송금액       |
 | PAYMENT_PRICE   | BIGINT       | 결제금액       |
-| EXCLUDING_SPOON_AND_FORK | Boolean | 수저, 포크 포함 여부 |
+| EXCLUDING_SPOON_AND_FORK | BOOLEAN | 수저, 포크 포함 여부 |
 | REQUEST_TO_RIDER | VARCHAR | 라이더에게 요청 사항 |
 
 #### ORDER_MENU
