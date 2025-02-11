@@ -1,1 +1,0 @@
-[![Watch on YouTube](https://img.youtube.com/vi/vC2ugC1KLlI/0.jpg)](https://www.youtube.com/watch?v=vC2ugC1KLlI)
