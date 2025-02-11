@@ -1,3 +1,10 @@
+## Swagger 문서
+![image](https://github.com/user-attachments/assets/ddcae3f8-509e-4ad9-9f89-746e87de5dbb)
+
+---
+
+![image](https://github.com/user-attachments/assets/80553a97-0ae1-4d66-af4b-c1fcfaac1c06)
+
 ## 📖 Swagger 문서 작성법
 
 ### 경로
