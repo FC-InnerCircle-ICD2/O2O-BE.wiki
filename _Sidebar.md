@@ -24,6 +24,8 @@
 
 ## [♻️ Git](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Git)
 
+## [📖 Swagger Docs](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Swagger-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EB%B2%95)
+
 ## [⭐MVP 중간 발표](https://www.notion.so/dd150cd74bbb4baca0d7aa72226768b6)
 
 ## 👩🏽‍🏫 멘토링 일지
