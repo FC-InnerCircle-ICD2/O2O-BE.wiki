@@ -1,5 +1,5 @@
 ## 이너써클 2기 o2o 백엔드
-<img width="1000" src="https://github.com/user-attachments/assets/7bda1b1c-e77a-4f74-be91-f21c69ddc4fc" width=100px alt="logo"/>    
+<img width="700" src="https://github.com/user-attachments/assets/7bda1b1c-e77a-4f74-be91-f21c69ddc4fc" width=100px alt="logo"/>    
 - 🚚 개발 기간 (2024.12.21 ~ 2024.03.08)
 
 ## 프로젝트 소개 📝
