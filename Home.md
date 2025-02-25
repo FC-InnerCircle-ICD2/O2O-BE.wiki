@@ -1,4 +1,4 @@
-## INNER CIRCLE 2th O2O BackEnd
+## 이너써클 2기 O2O backend
 - 🚚 개발 기간 (2024.12.21 ~ 2024.03.08)
 
 ## 프로젝트 소개 📝
