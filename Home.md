@@ -4,4 +4,4 @@
 온라인 음식 주문 서비스 개발
 
 ## 사용 기술 🧑‍💻
-<img alt="image" width="1550" src="https://github.com/user-attachments/assets/71d051af-a3c4-4571-8ac7-0ffb8d83fb2b" />
+<img alt="image" width="1300" src="https://github.com/user-attachments/assets/c56074be-6b01-4379-a3a4-17d53a58024a" />
