@@ -46,5 +46,6 @@
 
 ---
 
-__O2O 개발의 민족 백엔드팀 스토리__ 
-> INNER CIRCLE MVP 중간 발표자 : <span style="color: #1f883d;">@신용진</span>
+이것은 <span style="color: red;">빨간색</span> 텍스트입니다.  
+이것은 <span style="color: blue;">파란색</span> 텍스트입니다.  
+이것은 <span style="color: green;">초록색</span> 텍스트입니다.
