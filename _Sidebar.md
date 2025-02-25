@@ -47,4 +47,4 @@
 ---
 
 __O2O 개발의 민족 백엔드팀 스토리__   
-> **INNER CIRCLE MVP 중간 발표자:** @신용진
+> **INNER CIRCLE MVP 중간 발표자:** [@신용진](https://github.com/sirin0762)
