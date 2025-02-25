@@ -1,10 +1,9 @@
-## 이너써클 2기 o2o 백엔드
+## 프로젝트 소개 📝
+### 이너써클 2기 o2o 백엔드
 <img width="600" src="https://github.com/user-attachments/assets/7baa9665-0bb3-4f49-9a33-34be20e15f10" width=100px alt="logo"/>     
 
 - 🚚 개발 기간 (2024.12.21 ~ 2024.03.08)
-
-## 프로젝트 소개 📝
-온라인 음식 주문 서비스 개발
+- 온라인 음식 주문 서비스 개발
 
 ## 구성원 👨‍👨‍👧‍👧👨‍👨‍👧‍👧
 | `leader` [신용진](https://github.com/sirin0762) | `sub-leader` [박희찬](https://github.com/brinst07) | `member` [김승빈](https://github.com/seungbin-kim) | `member` [강민성](https://github.com/KMSKang) |
