@@ -31,7 +31,7 @@
 
 ## [📖 Swagger Docs](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Swagger-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EB%B2%95)
 
-## [⭐MVP 중간 발표](https://www.notion.so/dd150cd74bbb4baca0d7aa72226768b6)
+## ❓ 문제 해결 고민
 
 ## 👩🏽‍🏫 멘토링 일지
 - [24-12-28](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9012%E2%80%9028)
