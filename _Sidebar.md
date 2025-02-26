@@ -49,5 +49,5 @@
 __O2O 개발의 민족 스토리__   
 > **INNER CIRCLE MVP 발표자:** [@신용진](https://github.com/sirin0762) 🥇
 
-- INNER CIRCLE MVP 발표회 - ClientApp 시연영상
-- INNER CIRCLE MVP 발표회 - AdminApp 시연영상
+- INNER CIRCLE MVP - ClientApp 시연영상
+- INNER CIRCLE MVP - AdminApp 시연영상
