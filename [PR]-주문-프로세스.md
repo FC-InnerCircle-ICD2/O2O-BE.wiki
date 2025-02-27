@@ -1,4 +1,5 @@
-MVP 단계에서 구현한 주문 프로세스 입니다.
+MVP 단계에서 구현한 주문 프로세스 입니다.   
+
 ![image](https://github.com/user-attachments/assets/00b9639d-5ff3-4fd4-b2f6-67a7a038e750)
 
 1. 주문 결제하기
