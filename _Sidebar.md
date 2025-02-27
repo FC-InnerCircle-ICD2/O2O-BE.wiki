@@ -36,7 +36,8 @@
 
 ## ❓ 문제 해결 고민
 [(기능 설명) 주문 프로세스](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BPR%5D-(%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)-%EC%A3%BC%EB%AC%B8-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)   
-[(기능 설명) 실시간 급상승 검색어(가게)](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BPR%5D-(%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B8%89%EC%83%81%EC%8A%B9-%EA%B2%80%EC%83%89%EC%96%B4(%EA%B0%80%EA%B2%8C))
+[(기능 설명) 실시간 급상승 검색어(가게)](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BPR%5D-(%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B8%89%EC%83%81%EC%8A%B9-%EA%B2%80%EC%83%89%EC%96%B4(%EA%B0%80%EA%B2%8C))    
+[nextjs 도커 이미지 경량화를 통해 인프라 리소스 비용 줄이기](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BPR%5D-nextjs-%EB%8F%84%EC%BB%A4-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B2%BD%EB%9F%89%ED%99%94%EB%A5%BC-%ED%86%B5%ED%95%B4-%EC%9D%B8%ED%94%84%EB%9D%BC-%EB%A6%AC%EC%86%8C%EC%8A%A4-%EB%B9%84%EC%9A%A9-%EC%A4%84%EC%9D%B4%EA%B8%B0)
 
 ## 👩🏽‍🏫 멘토링 일지
 - [24-12-28](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9012%E2%80%9028)
