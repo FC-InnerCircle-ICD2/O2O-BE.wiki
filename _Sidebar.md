@@ -31,7 +31,8 @@
 
 ## [♻️ Git](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Git)
 
-## [📖 Swagger Docs](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Swagger-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EB%B2%95)
+## 📖 API 문서화
+[Swagger Docs](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Swagger-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EB%B2%95)
 
 ## ❓ 문제 해결 고민
 
