@@ -27,6 +27,7 @@
 
 ## 🔗 CI / CD
 [배포 파이프라인 구성 Ver.1 ‐ dev](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BCD%5D-%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%84%B1-Ver.1-%E2%80%90-dev)
+[배포 파이프라인 구성 Ver.2 - prod](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BCD%5D-%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%84%B1-Ver.2-%E2%80%90-prod)
 
 ## [♻️ Git](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Git)
 
