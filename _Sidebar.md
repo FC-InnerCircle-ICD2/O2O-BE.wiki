@@ -26,6 +26,7 @@
 [인프라 다이어그램 Ver.3 - prod](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%EC%9D%B8%ED%94%84%EB%9D%BC-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-Ver.3-%E2%80%90-prod)
 
 ## 🔗 CI / CD
+[배포 파이프라인 구성 Ver.1 ‐ dev](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BCD%5D-%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%84%B1-Ver.1-%E2%80%90-dev)
 
 ## [♻️ Git](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Git)
 
