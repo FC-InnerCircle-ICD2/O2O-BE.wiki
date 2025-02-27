@@ -35,6 +35,8 @@
 [Swagger Docs](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Swagger-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EB%B2%95)
 
 ## ❓ 문제 해결 고민
+[(기능 설명) 주문 프로세스](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BPR%5D-(%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)-%EC%A3%BC%EB%AC%B8-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)   
+[(기능 설명) 실시간 급상승 검색어(가게)](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BPR%5D-(%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B8%89%EC%83%81%EC%8A%B9-%EA%B2%80%EC%83%89%EC%96%B4(%EA%B0%80%EA%B2%8C))
 
 ## 👩🏽‍🏫 멘토링 일지
 - [24-12-28](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9012%E2%80%9028)
