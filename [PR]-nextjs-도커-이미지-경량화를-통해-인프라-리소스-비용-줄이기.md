@@ -97,5 +97,8 @@ const nextConfig: NextConfig = {
 ```
 위 옵션을 설정하고 next build 명령어를 사용하여 빌드를 하면, .next 폴더 하위에 standalone 폴더가 생성되고 이 폴더 내에 server.js 파일을 node 로 실행시켜 SSR 방식으로 프론트를 실행시키는 방법으로 진행했습니다.
 
+![image](https://github.com/user-attachments/assets/fcdbfa82-3d14-4c45-891a-d6b3fb8d2202)   
+https://nextjs.org/docs/app/api-reference/config/next-config-js/output
+
 ## 마치며
 결과적으로 빌드된 도커 이미지 크기가 약 1.1GB → 약 200MB 로 80% 정도 감소한 것을 확인할 수 있었습니다. 또한, 프론트엔드와 백엔드에서 말하는 SSR 방식의 의미가 다소 차이가 있다는 점을 알 수 있었던 계기가 되었습니다.
