@@ -11,7 +11,7 @@
 - 3순위 : 계속해서 디벨롭 시킬 수 있는 프로젝트 & 환경 만들기.
 
 ## 구성원 👨‍👨‍👧‍👧👨‍👨‍👧‍👧
-| `leader` [신용진](https://github.com/sirin0762) | `sub-leader` [박희찬](https://github.com/brinst07) | `member` [김승빈](https://github.com/seungbin-kim) | `member` [강민성](https://github.com/KMSKang) |
+| `leader` [신용진](https://github.com/sirin0762) | `member` [박희찬](https://github.com/brinst07) | `member` [김승빈](https://github.com/seungbin-kim) | `member` [강민성](https://github.com/KMSKang) |
 |--------|--------|--------|--------|
 |<img src="https://avatars.githubusercontent.com/sirin0762" width=100px alt="신용진"/> | <img src="https://avatars.githubusercontent.com/brinst07" width=100px alt="박희찬"/> | <img src="https://avatars.githubusercontent.com/seungbin-kim" width=100px alt="김승빈"/> | <img src="https://avatars.githubusercontent.com/KMSKang" width=100px alt="강민성"/> |
 | `member` [박수현](https://github.com/develpsh) | `member` [최해혁](https://github.com/hyuk12) | `member` [최다솔](https://github.com/dasolit) | `member` [한해용](https://github.com/haeyonghahn) |
