@@ -7,8 +7,8 @@
 `4. 25-01-19 13:30 : ORDER 테이블 ORDER_SUMMARY (주문내용요약) 컬럼 추가`
 
 ### 엔티티 목차
-* **[Order ERD](#order-erd)**
-* **[Payment ERD](#payment-erd)**
+* **[Order ERD](#-order-erd)**
+* **[Payment ERD](#-payment-erd)**
 
 ---
 
