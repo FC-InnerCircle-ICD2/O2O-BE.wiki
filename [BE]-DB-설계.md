@@ -196,11 +196,12 @@ erDiagram
         VARCHAR CLIENT_REVIEW_CONTENT "리뷰내용"
         BIGINT TOTAL_SCORE "리뷰점수"
         BIGINT TASTE_SCORE "맛점수"
-        BIGINT QUANTITY_SCORE "양점수"
+        BIGINT AMOUNT_SCORE "양점수"
         VARCHAR REPRESENTATIVE_IMAGE_URI "리뷰이미지"
         VARCHAR DELIVERY_QUALITY "배달퀄리티"
         BIGINT ADMIN_USER_ID "점주ID"
         VARCHAR ADMIN_REVIEW_CONTENT "점주리뷰내용"
+        TIMESTAMP ADMIN_REVIEWED_AT "점주리뷰시간"
     }
 ```
 
@@ -215,11 +216,12 @@ erDiagram
 | CLIENT_REVIEW_CONTENT | VARCHAR     | 리뷰내용       |
 | TOTAL_SCORE           | BIGINT      | 리뷰점수       |
 | TASTE_SCORE           | BIGINT      | 맛점수         |
-| QUANTITY_SCORE        | BIGINT      | 양점수         |
+| AMOUNT_SCORE          | BIGINT      | 양점수         |
 | REPRESENTATIVE_IMAGE_URI | VARCHAR  | 리뷰이미지     |
 | DELIVERY_QUALITY      | VARCHAR     | 배달퀄리티     |
 | ADMIN_USER_ID         | BIGINT      | 점주ID         |
 | ADMIN_REVIEW_CONTENT  | VARCHAR     | 점주리뷰내용   |
+| ADMIN_REVIEWED_AT     | TIMESTAMP   | 점주리뷰시간   |
 
 ---
 
