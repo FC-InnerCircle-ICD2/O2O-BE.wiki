@@ -279,6 +279,12 @@ erDiagram
         String NICK_NAME "닉네임"
         String PHONE "핸드폰번호"
     }
+
+    FAVORITES {
+        BIGINT ID "찜ID"
+        BIGINT USER_ID "사용자ID"
+        VARCHAR STORE_ID "점포ID"
+    }
 ```
 
 ### 📋 Member 상세설명
@@ -293,3 +299,10 @@ erDiagram
 | USER_NAME           | VARCHAR     | 실명           |
 | NICK_NAME           | VARCHAR     | 닉네임         |
 | PHONE               | VARCHAR     | 핸드폰번호     |
+
+#### FAVORITES
+| 컬럼명              | 데이터 타입 | 설명           |
+|---------------------|-------------|----------------|
+| ID                  | BIGINT (PK) | 찜ID           |
+| USER_ID             | BIGINT      | 사용자ID       |
+| STORE_ID            | VARCHAR     | 점포ID         |
