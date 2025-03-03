@@ -14,6 +14,8 @@ erDiagram
     ORDER {
         VARCHAR ID "주문ID"
         VARCHAR STORE_ID "점포ID"
+        VARCHAR STORE_NAME "점포이름"
+        VARCHAR STORE_IMAGE_THUMBNAIL "점포이미지"
         BIGINT USER_ID "사용자ID"
         VARCHAR ROAD_ADDRESS "도로명주소"
         VARCHAR JIBUN_ADDRESS "지번주소"
@@ -62,9 +64,11 @@ erDiagram
 ### 📋 Order 상세 설명
 #### ORDER
 | 컬럼명          | 데이터 타입  | 설명           |
-|-----------------|-------------|----------------|
+|-----------------|--------------|----------------|
 | ID              | VARCHAR (PK) | 주문ID         |
 | STORE_ID        | VARCHAR      | 점포ID         |
+| STORE_NAME      | VARCHAR      | 점포이름       |
+| STORE_IMAGE_THUMBNAIL | VARCHAR | 점포이미지    |
 | USER_ID         | BIGINT       | 사용자ID       |
 | ROAD_ADDRESS    | VARCHAR      | 도로명주소     |
 | JIBUN_ADDRESS   | VARCHAR      | 지번주소       |
