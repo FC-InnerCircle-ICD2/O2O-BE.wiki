@@ -6,6 +6,9 @@
 `3. 25-01-13 22:00 : ORDER쪽 ID 타입들 String/Long->Long 변경, 가격/수량 String->Long 변경`    
 `4. 25-01-19 13:30 : ORDER 테이블 ORDER_SUMMARY (주문내용요약) 컬럼 추가`
 
+### 엔티티 목차
+- Order ERD
+
 ---
 
 ### 📚 Order ERD
@@ -233,7 +236,7 @@ erDiagram
 #### CartDocument
 | 컬럼명                | 데이터 타입 | 설명           |
 |-----------------------|-------------|----------------|
-| id                    | String (PK) | 장바구니ID     |
+| _id                   | String (PK) | 장바구니ID     |
 | userId                | NumberLong  | 사용자ID       |
 | storeId               | String      | 점포ID         |
 | cartMenuDocuments     | Array       | 장바구니메뉴   |
