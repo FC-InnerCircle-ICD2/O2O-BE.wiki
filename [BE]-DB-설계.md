@@ -226,6 +226,34 @@ erDiagram
 
 ---
 
+### 📚 Cart ERD
+![image](https://github.com/user-attachments/assets/2d31f9cd-a870-44b2-99f9-b679b65f8c26)
+
+### 📋 Cart 상세 설명
+#### CartDocument
+| 컬럼명                | 데이터 타입 | 설명           |
+|-----------------------|-------------|----------------|
+| id                    | String (PK) | 장바구니ID     |
+| userId                | NumberLong  | 사용자ID       |
+| storeId               | String      | 점포ID         |
+| cartMenuDocuments     | Array       | 장바구니메뉴   |
+
+#### CartMenuDocument
+| 컬럼명                | 데이터 타입 | 설명           |
+|-----------------------|-------------|----------------|
+| sequence              | NumberLong  | 장바구니순서   |
+| menuId                | String      | 메뉴ID         |
+| quantity              | NumberLong  | 수량           |
+| cartMenuOptionGroupDocuments | Array | 장바구니메뉴옵션그룹 |
+
+#### CartMenuOptionGroupDocument
+| 컬럼명                | 데이터 타입 | 설명                   |
+|-----------------------|-------------|------------------------|
+| groupId               | String      | 장바구니메뉴옵션그룹ID |
+| optionIds             | Array       | 메뉴옵션               |
+
+---
+
 ### 📚 Review ERD
 ```mermaid
 erDiagram
