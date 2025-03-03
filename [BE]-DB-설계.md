@@ -6,7 +6,7 @@
 `3. 25-01-13 22:00 : ORDER쪽 ID 타입들 String/Long->Long 변경, 가격/수량 String->Long 변경`    
 `4. 25-01-19 13:30 : ORDER 테이블 ORDER_SUMMARY (주문내용요약) 컬럼 추가`
 
-### 엔티티 목차
+### 🏷️ 엔티티 목차
 * **[Order ERD](#-order-erd)**
 * **[Payment ERD](#-payment-erd)**
 * **[Store ERD](#-store-erd)**
