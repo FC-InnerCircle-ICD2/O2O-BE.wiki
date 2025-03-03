@@ -115,6 +115,47 @@ erDiagram
 
 ---
 
+### 📚 Payment ERD
+```mermaid
+erDiagram
+    PAYMENT {
+        BIGINT  ID "결제ID"
+        VARCHAR TYPE "PG사"
+        BIGINT  PAYMENT_PRICE "결제금액"
+        VARCHAR STATUS "결제상태"
+        VARCHAR PG_KEY "PG사 키"
+    }
+
+    REFUNDS {
+        BIGINT ID "환불ID"
+        VARCHAR STATUS "환불상태"
+        VARCHAR ORDER_ID "주문ID"
+        BIGINT ORDER_PRICE "주문금액"
+        BIGINT PAYMENT_ID "결제ID"
+    }
+```
+
+### 📋 Payment 상세 설명
+#### PAYMENT
+| 컬럼명                  | 데이터 타입 | 설명         |
+|-------------------------|-------------|--------------|
+| ID                      | BIGINT (PK) | 결제ID       |
+| TYPE                    | VARCHAR     | PG사         |
+| PAYMENT_PRICE           | BIGINT      | 결제금액     |
+| STATUS                  | VARCHAR     | 결제상태     |
+| PG_KEY                  | VARCHAR     | PG사 키      |
+
+#### REFUNDS
+| 컬럼명                  | 데이터 타입 | 설명         |
+|-------------------------|-------------|--------------|
+| ID                      | BIGINT (PK) | 환불ID       |
+| STATUS                  | VARCHAR     | 환불상태     |
+| ORDER_ID                | VARCHAR     | 주문ID       |
+| ORDER_PRICE             | BIGINT      | 주문금액     |
+| PAYMENT_ID              | BIGINT      | 결제ID       |
+
+---
+
 ### 📚 Store ERD
 <img width="900" height="700" alt="image (1)" src="https://github.com/user-attachments/assets/33c5f473-9556-40a9-9288-da6bc4c17735" />
 
