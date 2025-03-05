@@ -9,8 +9,15 @@
 
 2. 사용자 PG 결제
     1. 생성된 주문 정보를 바탕으로 사용자가 PG 결제를 진행합니다.
+<img src="https://github.com/user-attachments/assets/6037fc80-f65b-47fa-a99e-eff3ef46c07c" width="215" height="465"/>
 
 3. 결제 승인요청
     1. 사용자가 PG 결제를 끝내면 서버에서 결제에 대한 최종 승인을 PG사에 요청합니다.
     2. 정상 승인 및 커밋이 완료되면 주문이벤트를 점주서버로 전송합니다. (Redis Pub/Sub)
     3. 점주서버는 연결된 점주에게 주문정보 SSE 알림을 보냅니다.
+<img src="https://github.com/user-attachments/assets/1135c812-ff17-4131-bc06-d64e8626d1ec" width="215" height="465"/>
+
+---
+
+PG사 승인내역
+<img src="https://github.com/user-attachments/assets/24c9ef5c-f8d5-4df5-be16-7ba83c02f030" width="1010" alt="image"/>
