@@ -19,5 +19,9 @@
 
 ---
 
-PG사 승인내역
+PG 승인내역 - PAY200 핀테크팀
 <img src="https://github.com/user-attachments/assets/24c9ef5c-f8d5-4df5-be16-7ba83c02f030" width="1010" alt="image"/>
+
+PG 승인내역 - 토스페이먼츠
+<img src="https://github.com/user-attachments/assets/2d0fdf7c-bc20-4d9a-afba-683c0c575738" width="1582" alt="image"/>
+
