@@ -5,7 +5,7 @@
 1. 주문 결제하기
     1. 사용자가 결제수단을 선택한 뒤, 결제하기를 눌렀을 때 주문정보를 먼저 생성합니다.
     2. 주문요청 메뉴들을 검증하면서 주문정보와 결제정보를 생성하고, 주문번호 등을 응답합니다.
-<img src="https://github.com/user-attachments/assets/b0a9f16c-90f2-4143-95d0-f86ea8487ca8" width="430" height="930"/>
+<img src="https://github.com/user-attachments/assets/b0a9f16c-90f2-4143-95d0-f86ea8487ca8" width="215" height="465"/>
 
 2. 사용자 PG 결제
     1. 생성된 주문 정보를 바탕으로 사용자가 PG 결제를 진행합니다.
