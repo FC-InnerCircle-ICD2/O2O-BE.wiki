@@ -10,3 +10,5 @@ https://github.com/user-attachments/assets/9a0f5715-a3ec-499b-ab41-2940296f6fef
 ## Store Service Monitoring
 https://github.com/user-attachments/assets/0f191591-bb3e-4c04-8e70-fff3cb12d307
 
+## Client Application Log Monitoring
+https://github.com/user-attachments/assets/83886546-07b9-4558-99f1-a3d3072593bd
