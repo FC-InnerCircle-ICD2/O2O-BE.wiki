@@ -30,6 +30,7 @@
 [배포 파이프라인 구성 Ver.2 - prod](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BCD%5D-%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%84%B1-Ver.2-%E2%80%90-prod)
 
 ## 🖥️ 모니터링
+[클라이언트 앱 서비스 Grafana 모니터링](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%95%B1-%EC%84%9C%EB%B9%84%EC%8A%A4-Grafana-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 
 ## [♻️ Git](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Git)
 
