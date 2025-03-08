@@ -35,7 +35,8 @@
 ## [♻️ Git](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Git)
 
 ## 📖 API 문서화
-[Swagger Docs](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Swagger-Docs)
+[Swagger Docs](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Swagger-Docs)    
+[Notion API 문서화](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Notion-API-%EB%AC%B8%EC%84%9C%ED%99%94)
 
 ## ❓ 문제 해결 고민
 - [(기능 설명) 주문, 결제 프로세스](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BPR%5D-(%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)-%EC%A3%BC%EB%AC%B8,-%EA%B2%B0%EC%A0%9C-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
