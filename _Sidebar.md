@@ -35,6 +35,8 @@
 ## [♻️ Git](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Git)
 
 ## 📖 API 문서화
+서버에 문서를 반영해야 프론트 개발자 분들께서 확인할 수 있는 번거로움을 줄이기 위하여 Notion 으로 API 를 문서화하도록 변경했습니다.
+
 [Swagger Docs](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Swagger-Docs)    
 [Notion API 문서화](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5BBE%5D-Notion-API-%EB%AC%B8%EC%84%9C%ED%99%94)
 
