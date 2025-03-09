@@ -60,7 +60,7 @@
 ---
 
 __O2O 개발의 민족 스토리__   
-> 개발의 민족 프론트엔드 팀 :    
+> **개발의 민족 프론트엔드 팀 :**     
 > [@박용석](https://github.com/up456) [@전수현](https://github.com/freechird2) [@이영률](https://github.com/youngryul) [@정연희](https://github.com/yeonhee7935)     
 >
 > **INNER CIRCLE MVP 발표자 :**    
