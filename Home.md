@@ -24,7 +24,7 @@
 ![KakaoTalk_20250309_124221250_11](https://github.com/user-attachments/assets/7cfdee9e-05be-4922-b014-f8458c04f35f)
 사진 설명 : 왼쪽부터 [@해용님](https://github.com/haeyonghahn), [@승빈님](https://github.com/seungbin-kim), 멘토님, [@용진님](https://github.com/sirin0762), [@민성님](https://github.com/KMSKang) | 부득이한 사정으로 최종 발표 때 참여하지 못한 [@해혁님](https://github.com/hyuk12), [@수현님](https://github.com/develpsh), [@희찬님](https://github.com/brinst07), [@다솔님](https://github.com/dasolit)
 
-## 시연 영상
+## 🎥 시연 영상
 [개발의민족 프론트엔드팀](https://github.com/FC-InnerCircle-ICD2/O2O-FE) [@용석님](https://github.com/up456) 촬영
 
 ### 회원가입, 로그인, 로그아웃
