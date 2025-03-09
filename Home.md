@@ -22,6 +22,6 @@
 
 ## ‼️ 최종 결과 🏆
 ![KakaoTalk_20250309_124221250_11](https://github.com/user-attachments/assets/7cfdee9e-05be-4922-b014-f8458c04f35f)
-사진 설명 : 왼쪽부터 [@해용님](https://github.com/haeyonghahn), [@승빈님](https://github.com/seungbin-kim), 멘토님, [@용진님](https://github.com/sirin0762), [@민성님](https://github.com/KMSKang) | 부득이한 사정으로 최종 발표 때 참여하지 못한 [@해혁님](https://github.com/hyuk12), [@수현님](https://github.com/develpsh), [@희찬님](https://github.com/brinst07), [@다솔님](https://github.com/dasolit)
+사진 : 왼쪽부터 [@해용님](https://github.com/haeyonghahn), [@승빈님](https://github.com/seungbin-kim), 멘토님, [@용진님](https://github.com/sirin0762), [@민성님](https://github.com/KMSKang) | 부득이한 사정으로 최종 발표 때 참여하지 못한 [@해혁님](https://github.com/hyuk12), [@수현님](https://github.com/develpsh), [@희찬님](https://github.com/brinst07), [@다솔님](https://github.com/dasolit)
 
 https://github.com/user-attachments/assets/137cd217-b65d-4f04-ab3a-cd1a296e0833
