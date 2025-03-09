@@ -2,7 +2,7 @@
 ### 이너써클 2기 o2o 백엔드
 <img width="600" src="https://github.com/user-attachments/assets/7baa9665-0bb3-4f49-9a33-34be20e15f10" width=100px alt="logo"/>     
 
-- 🚚 개발 기간 (2024.12.21 ~ 2024.03.08)
+- 🚚 개발 기간 (2024.12.21 ~ 2025.03.08)
 - 온라인 음식 주문 서비스 개발(서비스)
 
 ## 프로젝트 목표 🎯
