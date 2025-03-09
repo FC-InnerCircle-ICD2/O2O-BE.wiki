@@ -59,8 +59,8 @@
 ---
 
 __O2O 개발의 민족 스토리__   
-> **INNER CIRCLE MVP 발표자:** [@이영률](https://github.com/youngryul) [@신용진](https://github.com/sirin0762) 🥇   
-> **INNER CIRCLE 최종 발표자:** [@박용석](https://github.com/up456) [@신용진](https://github.com/sirin0762) 🏆
+> **INNER CIRCLE MVP 발표자:**    [@이영률](https://github.com/youngryul) [@신용진](https://github.com/sirin0762) 🥇   
+> **INNER CIRCLE 최종 발표자:**   [@박용석](https://github.com/up456) [@신용진](https://github.com/sirin0762) 🏆
 
 - [INNER CIRCLE MVP - Client App 데모 영상](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EC%8A%A4%ED%86%A0%EB%A6%AC%5D-INNER-CIRCLE-MVP-%E2%80%90-Client-App-%EB%8D%B0%EB%AA%A8-%EC%98%81%EC%83%81)
 - [INNER CIRCLE MVP - Admin App 데모 영상](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EC%8A%A4%ED%86%A0%EB%A6%AC%5D-INNER-CIRCLE-MVP-%E2%80%90-Admin-App-%EB%8D%B0%EB%AA%A8-%EC%98%81%EC%83%81)
