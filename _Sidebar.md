@@ -71,3 +71,4 @@ __O2O 개발의 민족 스토리__
 
 - [INNER CIRCLE MVP - Client App 데모 영상](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EC%8A%A4%ED%86%A0%EB%A6%AC%5D-INNER-CIRCLE-MVP-%E2%80%90-Client-App-%EB%8D%B0%EB%AA%A8-%EC%98%81%EC%83%81)
 - [INNER CIRCLE MVP - Admin App 데모 영상](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki/%5B%EC%8A%A4%ED%86%A0%EB%A6%AC%5D-INNER-CIRCLE-MVP-%E2%80%90-Admin-App-%EB%8D%B0%EB%AA%A8-%EC%98%81%EC%83%81)
+- [INNER CIRCLE 최종 발표 - 시연 영상](https://github.com/FC-InnerCircle-ICD2/O2O-BE/wiki#-%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EC%8B%9C%EC%97%B0-%EC%98%81%EC%83%81) 
