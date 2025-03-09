@@ -25,3 +25,45 @@
 사진 설명 : 왼쪽부터 [@해용님](https://github.com/haeyonghahn), [@승빈님](https://github.com/seungbin-kim), 멘토님, [@용진님](https://github.com/sirin0762), [@민성님](https://github.com/KMSKang) | 부득이한 사정으로 최종 발표 때 참여하지 못한 [@해혁님](https://github.com/hyuk12), [@수현님](https://github.com/develpsh), [@희찬님](https://github.com/brinst07), [@다솔님](https://github.com/dasolit)
 
 https://github.com/user-attachments/assets/137cd217-b65d-4f04-ab3a-cd1a296e0833
+
+## 시연 영상
+
+### 회원가입, 로그인, 로그아웃
+https://github.com/user-attachments/assets/137cd217-b65d-4f04-ab3a-cd1a296e0833
+
+### 찜기능
+https://github.com/user-attachments/assets/4d7879b9-59f8-4ccc-a16f-88711260e2d8
+
+### 주소 관리
+https://github.com/user-attachments/assets/05df5f53-052c-4a8a-a223-57dffc6f7456
+
+### 위치 기반 음식점 목록
+https://github.com/user-attachments/assets/081863c7-3ca0-4fed-bc9b-ed9fab00bf38
+
+### 카테고리 & 정렬 기능
+https://github.com/user-attachments/assets/937309a6-8391-4bc6-b74c-cb08f3dd17e1
+
+### 음식 주문 결제
+https://github.com/user-attachments/assets/809ea727-fa4d-42f0-8fda-b768ec975c16
+
+### 음식 주문 취소
+https://github.com/user-attachments/assets/4b2c8142-5672-4b00-8a6a-bdb0a33ffb99
+
+### 리뷰 관리
+https://github.com/user-attachments/assets/2c2a6d71-b29b-4cd8-86e2-1d15db8fed9e
+
+### 검색
+https://github.com/user-attachments/assets/0c2e4e62-0b2e-46f6-b44c-fc0b1b97fb3c
+
+### 공유하기
+https://github.com/user-attachments/assets/53b970af-5ffd-4877-a01a-91db1af0f868
+
+### (점주) 주문 & 대시보드
+https://github.com/user-attachments/assets/1d2eafef-a88d-4dad-8dcb-459e63766132
+
+### (점주) 주문 취소 & 주문 취소 내역
+https://github.com/user-attachments/assets/2d5d0667-419c-4321-bda6-72c678fd50b6
+
+### (점주) 리뷰 관리
+https://github.com/user-attachments/assets/c3560136-0b18-40a3-8a6a-542fdee5089e
+
